@@ -6351,6 +6351,19 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918688",
+      "d": "30/11/2026",
+      "ym": "2026-11",
+      "lj": "Amazon",
+      "pb": "RMA",
+      "sk": "TI1666",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 845.48
+    },
+    {
       "n": "99918687",
       "d": "30/11/2026",
       "ym": "2026-11",
@@ -7297,7 +7310,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1782.5
+      "vl": 1782.05
     },
     {
       "n": "99918613",
@@ -7713,7 +7726,7 @@
       "pr": "—",
       "gr": "Atendimento SAC",
       "st": "Pendente",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918579",
@@ -7739,7 +7752,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1119.3
+      "vl": 1119.03
     },
     {
       "n": "99918577",
@@ -7945,7 +7958,7 @@
       "sk": "TI1686",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 1739.9
     },
@@ -9092,19 +9105,6 @@
       "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 599.9
-    },
-    {
-      "n": "99918442",
-      "d": "13/11/2026",
-      "ym": "2026-11",
-      "lj": "Mercado Livre",
-      "pb": "RMA",
-      "sk": "TI1602",
-      "tr": "Mercado Envios",
-      "pr": "—",
-      "gr": "Financeiro (Cancelamento indevido)",
-      "st": "Pendente",
-      "vl": 1372.9
     },
     {
       "n": "99918441",
@@ -10664,7 +10664,7 @@
       "pr": "—",
       "gr": "Chamados Marketplaces",
       "st": "Em andamento",
-      "vl": 1019.09
+      "vl": 1019.9
     },
     {
       "n": "99918186",
@@ -11028,7 +11028,7 @@
       "pr": "—",
       "gr": "Financeiro (Estorno)",
       "st": "Novo",
-      "vl": 1880.03
+      "vl": 1880.3
     },
     {
       "n": "99918107",
@@ -12198,7 +12198,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1032.4
+      "vl": 1032.04
     },
     {
       "n": "99917358",
@@ -12497,7 +12497,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1691.6
+      "vl": 1691.06
     },
     {
       "n": "99917016",
@@ -12991,7 +12991,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1695.09
+      "vl": 1695.9
     },
     {
       "n": "99916268",
@@ -14356,7 +14356,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Pendente",
-      "vl": 1000.9
+      "vl": 1000.09
     },
     {
       "n": "99914206",
@@ -15357,7 +15357,7 @@
       "pr": "—",
       "gr": "Em análise",
       "st": "Novo",
-      "vl": 1572.06
+      "vl": 1572.6
     },
     {
       "n": "99911694",
@@ -19533,7 +19533,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-11-30T17:37:35.990950-03:00",
+  "ticketsRawUpdatedAt": "2026-11-30T18:08:01.455586-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -30743,7 +30743,7 @@
       "frete": 0.0,
       "total": 348.16,
       "valor_real_fechado": 0.0,
-      "aceito": true
+      "aceito": false
     },
     {
       "pedido": "701-2188353-7590628",
@@ -31032,7 +31032,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": true
+      "aceito": false
     },
     {
       "pedido": "702-6193902-4825059",
@@ -31117,7 +31117,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": true
+      "aceito": false
     },
     {
       "pedido": "702-4119527-3001046",
@@ -31236,7 +31236,7 @@
       "frete": 0.0,
       "total": 327.41,
       "valor_real_fechado": 300.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-2527025-2686625",
@@ -31256,7 +31256,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-11-30T17:37:35.990950-03:00",
+  "descontosUpdatedAt": "2026-11-30T18:08:01.455586-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -31778,7 +31778,7 @@
     "2026-11": {
       "amazon": {
         "count": 34,
-        "countAceito": 15,
+        "countAceito": 16,
         "descontoTotal": 8460.0,
         "custoTotal": 48181.93,
         "valorPedidoTotal": 60490.82,
@@ -31789,7 +31789,7 @@
       },
       "mercadolivre": {
         "count": 23,
-        "countAceito": 14,
+        "countAceito": 12,
         "descontoTotal": 1538.32,
         "custoTotal": 30417.41,
         "valorPedidoTotal": 45638.34,
@@ -31800,7 +31800,7 @@
       },
       "shopee": {
         "count": 2,
-        "countAceito": 2,
+        "countAceito": 1,
         "descontoTotal": 610.0,
         "custoTotal": 1103.42,
         "valorPedidoTotal": 2009.25,
