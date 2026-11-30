@@ -6351,6 +6351,32 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918687",
+      "d": "30/11/2026",
+      "ym": "2026-11",
+      "lj": "Casas Bahia/Via Varejo",
+      "pb": "RMA",
+      "sk": "TI1571",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1155.48
+    },
+    {
+      "n": "99918686",
+      "d": "30/11/2026",
+      "ym": "2026-11",
+      "lj": "Amazon",
+      "pb": "Insatisfação Compra",
+      "sk": "TI1844",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 0.0
+    },
+    {
       "n": "99918685",
       "d": "30/11/2026",
       "ym": "2026-11",
@@ -6490,7 +6516,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 1285.9
     },
     {
@@ -7088,7 +7114,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 289.9
     },
     {
@@ -7114,7 +7140,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 843.26
     },
     {
@@ -7153,7 +7179,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 1057.22
     },
     {
@@ -7271,7 +7297,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1782.05
+      "vl": 1782.5
     },
     {
       "n": "99918613",
@@ -7334,7 +7360,7 @@
       "sk": "TI1580",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1189.9
     },
@@ -7361,7 +7387,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 919.9
     },
     {
@@ -7374,7 +7400,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 919.9
     },
     {
@@ -7478,7 +7504,7 @@
       "tr": "Trilog",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 5503.31
     },
     {
@@ -7517,7 +7543,7 @@
       "tr": "Alfa Transportes",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 1054.25
     },
     {
@@ -7659,7 +7685,7 @@
       "sk": "TI1738",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 464.56
     },
@@ -7687,7 +7713,7 @@
       "pr": "—",
       "gr": "Atendimento SAC",
       "st": "Pendente",
-      "vl": 1555.4
+      "vl": 1555.04
     },
     {
       "n": "99918579",
@@ -7713,7 +7739,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1119.03
+      "vl": 1119.3
     },
     {
       "n": "99918577",
@@ -8361,7 +8387,7 @@
       "sk": "TI1705",
       "tr": "Trilog",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 2287.26
     },
@@ -8700,7 +8726,7 @@
       "tr": "Alfa Transportes",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 919.9
     },
     {
@@ -8920,8 +8946,8 @@
       "sk": "TI1758",
       "tr": "Trilog",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
-      "st": "Pendente",
+      "gr": "Monitoramento Devolução",
+      "st": "Novo",
       "vl": 3371.79
     },
     {
@@ -9391,19 +9417,6 @@
       "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 534.59
-    },
-    {
-      "n": "99918406",
-      "d": "10/11/2026",
-      "ym": "2026-11",
-      "lj": "Mercado Livre",
-      "pb": "RMA",
-      "sk": "TI1602",
-      "tr": "Correios",
-      "pr": "—",
-      "gr": "Financeiro (Cancelamento indevido)",
-      "st": "Pendente",
-      "vl": 1372.9
     },
     {
       "n": "99918405",
@@ -10262,19 +10275,6 @@
       "gr": "Chamados Marketplaces",
       "st": "Em andamento",
       "vl": 0.0
-    },
-    {
-      "n": "99918278",
-      "d": "29/10/2026",
-      "ym": "2026-10",
-      "lj": "Mercado Livre",
-      "pb": "RMA",
-      "sk": "TI1514",
-      "tr": "Alfa Transportes",
-      "pr": "—",
-      "gr": "Financeiro (Cancelamento indevido)",
-      "st": "Pendente",
-      "vl": 1859.9
     },
     {
       "n": "99918277",
@@ -14679,7 +14679,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -14822,7 +14822,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17357,7 +17357,7 @@
       "sk": "TI693  1 unidade",
       "tr": "Correios",
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17409,7 +17409,7 @@
       "sk": "TI824  1 unidade",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17487,7 +17487,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17630,7 +17630,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17643,7 +17643,7 @@
       "sk": "",
       "tr": "Correios",
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17669,7 +17669,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17682,7 +17682,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17695,7 +17695,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17708,7 +17708,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17721,7 +17721,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17734,7 +17734,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17747,7 +17747,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17760,7 +17760,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17773,7 +17773,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17786,7 +17786,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17799,7 +17799,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17812,7 +17812,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17825,7 +17825,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17838,7 +17838,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17851,7 +17851,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17864,7 +17864,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17877,7 +17877,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17890,7 +17890,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17903,7 +17903,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17916,7 +17916,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17929,7 +17929,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17942,7 +17942,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17955,7 +17955,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17968,7 +17968,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17981,7 +17981,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17994,7 +17994,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18007,7 +18007,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18020,7 +18020,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18033,7 +18033,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18046,7 +18046,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18059,7 +18059,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18072,7 +18072,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18085,7 +18085,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18098,7 +18098,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18111,7 +18111,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18124,7 +18124,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18137,7 +18137,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18150,7 +18150,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18176,7 +18176,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18189,7 +18189,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18202,7 +18202,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18215,7 +18215,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18228,7 +18228,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18241,7 +18241,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18254,7 +18254,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18267,7 +18267,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18280,7 +18280,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18293,7 +18293,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18306,7 +18306,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18319,7 +18319,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18332,7 +18332,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18345,7 +18345,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18358,7 +18358,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18371,7 +18371,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18384,7 +18384,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18397,7 +18397,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18410,7 +18410,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18423,7 +18423,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18436,7 +18436,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18449,7 +18449,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18462,7 +18462,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18475,7 +18475,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18488,7 +18488,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18501,7 +18501,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18514,7 +18514,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18527,7 +18527,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18540,7 +18540,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18553,7 +18553,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18566,7 +18566,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18579,7 +18579,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18592,7 +18592,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18605,7 +18605,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18631,7 +18631,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18644,7 +18644,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18657,7 +18657,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18670,7 +18670,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18683,7 +18683,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18696,7 +18696,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18709,7 +18709,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18722,7 +18722,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18735,7 +18735,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18748,7 +18748,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18761,7 +18761,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18774,7 +18774,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18787,7 +18787,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18800,7 +18800,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18813,7 +18813,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18826,7 +18826,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18839,7 +18839,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18852,7 +18852,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18865,7 +18865,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18878,7 +18878,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18891,7 +18891,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18904,7 +18904,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18917,7 +18917,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18930,7 +18930,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18943,7 +18943,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18956,7 +18956,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18969,7 +18969,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18982,7 +18982,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18995,7 +18995,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19008,7 +19008,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19021,7 +19021,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19034,7 +19034,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19047,7 +19047,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19060,7 +19060,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19073,7 +19073,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19086,7 +19086,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19099,7 +19099,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19112,7 +19112,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19125,7 +19125,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19138,7 +19138,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19151,7 +19151,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19164,7 +19164,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19177,7 +19177,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19190,7 +19190,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19203,7 +19203,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19216,7 +19216,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19229,7 +19229,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19242,7 +19242,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19268,7 +19268,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19281,7 +19281,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19307,7 +19307,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19320,7 +19320,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19333,7 +19333,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19346,7 +19346,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19359,7 +19359,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19372,7 +19372,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19385,7 +19385,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19398,7 +19398,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19411,7 +19411,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19463,7 +19463,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19533,7 +19533,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-11-30T15:37:37.202149-03:00",
+  "ticketsRawUpdatedAt": "2026-11-30T16:07:59.779577-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -27614,7 +27614,7 @@
       "desc_sug": 386.64,
       "frete": 0.0,
       "total": 386.64,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -27648,7 +27648,7 @@
       "desc_sug": 327.41,
       "frete": 0.0,
       "total": 327.41,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -27699,7 +27699,7 @@
       "desc_sug": 122.81,
       "frete": 55.09,
       "total": 177.9,
-      "valor_real_fechado": 120.0,
+      "valor_real_fechado": 120,
       "aceito": true
     },
     {
@@ -27716,7 +27716,7 @@
       "desc_sug": 210.57,
       "frete": 0.0,
       "total": 210.57,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -27733,7 +27733,7 @@
       "desc_sug": 160.66,
       "frete": 124.36,
       "total": 285.02,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": true
     },
     {
@@ -27750,7 +27750,7 @@
       "desc_sug": 660.0,
       "frete": 0.0,
       "total": 660.0,
-      "valor_real_fechado": 660.0,
+      "valor_real_fechado": 660,
       "aceito": false
     },
     {
@@ -27767,7 +27767,7 @@
       "desc_sug": 107.42,
       "frete": 0.0,
       "total": 107.42,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -27784,7 +27784,7 @@
       "desc_sug": 862.59,
       "frete": 0.0,
       "total": 862.59,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -27835,7 +27835,7 @@
       "desc_sug": 329.59,
       "frete": 88.16,
       "total": 417.75,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -27852,7 +27852,7 @@
       "desc_sug": 163.93,
       "frete": 0.0,
       "total": 163.93,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -27886,7 +27886,7 @@
       "desc_sug": 176.5,
       "frete": 0.0,
       "total": 176.5,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -27903,7 +27903,7 @@
       "desc_sug": 176.5,
       "frete": 0.0,
       "total": 176.5,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": false
     },
     {
@@ -27920,7 +27920,7 @@
       "desc_sug": 206.77,
       "frete": 76.93,
       "total": 283.7,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": true
     },
     {
@@ -27971,7 +27971,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -28022,7 +28022,7 @@
       "desc_sug": 267.26,
       "frete": 0.0,
       "total": 267.26,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -28090,7 +28090,7 @@
       "desc_sug": 329.59,
       "frete": 88.16,
       "total": 417.75,
-      "valor_real_fechado": 380.0,
+      "valor_real_fechado": 380,
       "aceito": true
     },
     {
@@ -28107,7 +28107,7 @@
       "desc_sug": 1222.28,
       "frete": 496.06,
       "total": 1718.34,
-      "valor_real_fechado": 500.0,
+      "valor_real_fechado": 500,
       "aceito": true
     },
     {
@@ -28124,7 +28124,7 @@
       "desc_sug": 107.42,
       "frete": 0.0,
       "total": 107.42,
-      "valor_real_fechado": 50.0,
+      "valor_real_fechado": 50,
       "aceito": false
     },
     {
@@ -28209,7 +28209,7 @@
       "desc_sug": 1222.28,
       "frete": 496.06,
       "total": 1718.34,
-      "valor_real_fechado": 500.0,
+      "valor_real_fechado": 500,
       "aceito": true
     },
     {
@@ -28260,7 +28260,7 @@
       "desc_sug": 327.41,
       "frete": 0.0,
       "total": 327.41,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -28328,7 +28328,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -28345,7 +28345,7 @@
       "desc_sug": 297.47,
       "frete": 196.9,
       "total": 494.37,
-      "valor_real_fechado": 220.0,
+      "valor_real_fechado": 220,
       "aceito": true
     },
     {
@@ -28396,7 +28396,7 @@
       "desc_sug": 3.84,
       "frete": 0.0,
       "total": 3.84,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -28447,7 +28447,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -28464,7 +28464,7 @@
       "desc_sug": 122.81,
       "frete": 45.01,
       "total": 167.82,
-      "valor_real_fechado": 150.0,
+      "valor_real_fechado": 150,
       "aceito": false
     },
     {
@@ -28498,7 +28498,7 @@
       "desc_sug": 327.41,
       "frete": 244.08,
       "total": 571.49,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -28532,7 +28532,7 @@
       "desc_sug": 392.2,
       "frete": 0.0,
       "total": 392.2,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -28549,7 +28549,7 @@
       "desc_sug": 261.69,
       "frete": 235.17,
       "total": 496.86,
-      "valor_real_fechado": 350.0,
+      "valor_real_fechado": 350,
       "aceito": true
     },
     {
@@ -28566,7 +28566,7 @@
       "desc_sug": 348.16,
       "frete": 0.0,
       "total": 348.16,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -28617,7 +28617,7 @@
       "desc_sug": 421.01,
       "frete": 0.0,
       "total": 421.01,
-      "valor_real_fechado": 415.0,
+      "valor_real_fechado": 415,
       "aceito": true
     },
     {
@@ -28651,7 +28651,7 @@
       "desc_sug": 1222.28,
       "frete": 427.55,
       "total": 1649.83,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": false
     },
     {
@@ -28702,7 +28702,7 @@
       "desc_sug": 97.0,
       "frete": 0.0,
       "total": 97.0,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -28719,7 +28719,7 @@
       "desc_sug": 91.77,
       "frete": 0.0,
       "total": 91.77,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -28753,7 +28753,7 @@
       "desc_sug": 1038.26,
       "frete": 0.0,
       "total": 1038.26,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -28770,7 +28770,7 @@
       "desc_sug": 1038.26,
       "frete": 0.0,
       "total": 1038.26,
-      "valor_real_fechado": 1020.0,
+      "valor_real_fechado": 1020,
       "aceito": false
     },
     {
@@ -28787,7 +28787,7 @@
       "desc_sug": 111.23,
       "frete": 37.85,
       "total": 149.08,
-      "valor_real_fechado": 145.0,
+      "valor_real_fechado": 145,
       "aceito": false
     },
     {
@@ -28804,7 +28804,7 @@
       "desc_sug": 329.59,
       "frete": 0.0,
       "total": 329.59,
-      "valor_real_fechado": 320.0,
+      "valor_real_fechado": 320,
       "aceito": false
     },
     {
@@ -28872,7 +28872,7 @@
       "desc_sug": 267.26,
       "frete": 0.0,
       "total": 267.26,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -28889,7 +28889,7 @@
       "desc_sug": 708.56,
       "frete": 212.27,
       "total": 920.83,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": false
     },
     {
@@ -28906,7 +28906,7 @@
       "desc_sug": 386.01,
       "frete": 0.0,
       "total": 386.01,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -28923,7 +28923,7 @@
       "desc_sug": 708.56,
       "frete": 0.0,
       "total": 708.56,
-      "valor_real_fechado": 700.0,
+      "valor_real_fechado": 700,
       "aceito": true
     },
     {
@@ -28940,7 +28940,7 @@
       "desc_sug": 255.23,
       "frete": 0.0,
       "total": 255.23,
-      "valor_real_fechado": 255.0,
+      "valor_real_fechado": 255,
       "aceito": true
     },
     {
@@ -28957,7 +28957,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": true
     },
     {
@@ -28974,7 +28974,7 @@
       "desc_sug": 343.15,
       "frete": 278.39,
       "total": 621.54,
-      "valor_real_fechado": 480.0,
+      "valor_real_fechado": 480,
       "aceito": true
     },
     {
@@ -29008,7 +29008,7 @@
       "desc_sug": 253.8,
       "frete": 0.0,
       "total": 253.8,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29042,7 +29042,7 @@
       "desc_sug": 148.73,
       "frete": 0.0,
       "total": 148.73,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29076,7 +29076,7 @@
       "desc_sug": 123.77,
       "frete": 197.51,
       "total": 321.28,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29110,7 +29110,7 @@
       "desc_sug": 468.6,
       "frete": 0.0,
       "total": 468.6,
-      "valor_real_fechado": 468.0,
+      "valor_real_fechado": 468,
       "aceito": false
     },
     {
@@ -29127,7 +29127,7 @@
       "desc_sug": 370.23,
       "frete": 0.0,
       "total": 370.23,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29144,7 +29144,7 @@
       "desc_sug": 119.59,
       "frete": 232.08,
       "total": 351.67,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -29161,7 +29161,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29178,7 +29178,7 @@
       "desc_sug": 1151.77,
       "frete": 0.0,
       "total": 1151.77,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29195,7 +29195,7 @@
       "desc_sug": 169.2,
       "frete": 63.82,
       "total": 233.02,
-      "valor_real_fechado": 220.0,
+      "valor_real_fechado": 220,
       "aceito": true
     },
     {
@@ -29212,7 +29212,7 @@
       "desc_sug": 148.73,
       "frete": 0.0,
       "total": 148.73,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29229,7 +29229,7 @@
       "desc_sug": 111.23,
       "frete": 40.58,
       "total": 151.81,
-      "valor_real_fechado": 150.0,
+      "valor_real_fechado": 150,
       "aceito": true
     },
     {
@@ -29246,7 +29246,7 @@
       "desc_sug": 959.81,
       "frete": 0.0,
       "total": 959.81,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29263,7 +29263,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -29280,7 +29280,7 @@
       "desc_sug": 392.2,
       "frete": 285.82,
       "total": 678.02,
-      "valor_real_fechado": 670.0,
+      "valor_real_fechado": 670,
       "aceito": true
     },
     {
@@ -29297,7 +29297,7 @@
       "desc_sug": 370.23,
       "frete": 0.0,
       "total": 370.23,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -29314,7 +29314,7 @@
       "desc_sug": 97.0,
       "frete": 0.0,
       "total": 97.0,
-      "valor_real_fechado": 100.0,
+      "valor_real_fechado": 100,
       "aceito": true
     },
     {
@@ -29331,7 +29331,7 @@
       "desc_sug": 1222.28,
       "frete": 771.15,
       "total": 1993.43,
-      "valor_real_fechado": 1900.0,
+      "valor_real_fechado": 1900,
       "aceito": true
     },
     {
@@ -29348,7 +29348,7 @@
       "desc_sug": 179.38,
       "frete": 538.12,
       "total": 717.5,
-      "valor_real_fechado": 400.0,
+      "valor_real_fechado": 400,
       "aceito": true
     },
     {
@@ -29365,7 +29365,7 @@
       "desc_sug": 245.9,
       "frete": 81.33,
       "total": 327.23,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -29382,7 +29382,7 @@
       "desc_sug": 1222.28,
       "frete": 0.0,
       "total": 1222.28,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -29399,7 +29399,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29416,7 +29416,7 @@
       "desc_sug": 107.42,
       "frete": 81.78,
       "total": 189.2,
-      "valor_real_fechado": 160.0,
+      "valor_real_fechado": 160,
       "aceito": true
     },
     {
@@ -29433,7 +29433,7 @@
       "desc_sug": 252.51,
       "frete": 0.0,
       "total": 252.51,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -29450,7 +29450,7 @@
       "desc_sug": 272.14,
       "frete": 0.0,
       "total": 272.14,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -29467,7 +29467,7 @@
       "desc_sug": 313.39,
       "frete": 0.0,
       "total": 313.39,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29484,7 +29484,7 @@
       "desc_sug": 0.0,
       "frete": 241.79,
       "total": 241.79,
-      "valor_real_fechado": 200.0,
+      "valor_real_fechado": 200,
       "aceito": true
     },
     {
@@ -29501,7 +29501,7 @@
       "desc_sug": 252.51,
       "frete": 0.0,
       "total": 252.51,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": true
     },
     {
@@ -29518,7 +29518,7 @@
       "desc_sug": 1222.28,
       "frete": 556.17,
       "total": 1778.45,
-      "valor_real_fechado": 550.0,
+      "valor_real_fechado": 550,
       "aceito": false
     },
     {
@@ -29535,7 +29535,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": true
     },
     {
@@ -29552,7 +29552,7 @@
       "desc_sug": 370.23,
       "frete": 0.0,
       "total": 370.23,
-      "valor_real_fechado": 207.0,
+      "valor_real_fechado": 207,
       "aceito": true
     },
     {
@@ -29569,7 +29569,7 @@
       "desc_sug": 273.42,
       "frete": 0.0,
       "total": 273.42,
-      "valor_real_fechado": 270.0,
+      "valor_real_fechado": 270,
       "aceito": false
     },
     {
@@ -29586,7 +29586,7 @@
       "desc_sug": 370.23,
       "frete": 0.0,
       "total": 370.23,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": false
     },
     {
@@ -29603,7 +29603,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 55.0,
+      "valor_real_fechado": 55,
       "aceito": true
     },
     {
@@ -29620,7 +29620,7 @@
       "desc_sug": 255.23,
       "frete": 286.89,
       "total": 542.12,
-      "valor_real_fechado": 350.0,
+      "valor_real_fechado": 350,
       "aceito": false
     },
     {
@@ -29637,7 +29637,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29654,7 +29654,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29671,7 +29671,7 @@
       "desc_sug": 145.5,
       "frete": 0.0,
       "total": 145.5,
-      "valor_real_fechado": 111.0,
+      "valor_real_fechado": 111,
       "aceito": true
     },
     {
@@ -29688,7 +29688,7 @@
       "desc_sug": 145.5,
       "frete": 0.0,
       "total": 145.5,
-      "valor_real_fechado": 145.0,
+      "valor_real_fechado": 145,
       "aceito": true
     },
     {
@@ -29705,7 +29705,7 @@
       "desc_sug": 93.48,
       "frete": 0.0,
       "total": 93.48,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -29722,7 +29722,7 @@
       "desc_sug": 862.59,
       "frete": 0.0,
       "total": 862.59,
-      "valor_real_fechado": 850.0,
+      "valor_real_fechado": 850,
       "aceito": true
     },
     {
@@ -29739,7 +29739,7 @@
       "desc_sug": 386.01,
       "frete": 189.19,
       "total": 575.2,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -29756,7 +29756,7 @@
       "desc_sug": 316.0,
       "frete": 0.0,
       "total": 316.0,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -29790,7 +29790,7 @@
       "desc_sug": 430.23,
       "frete": 122.33,
       "total": 552.56,
-      "valor_real_fechado": 450.0,
+      "valor_real_fechado": 450,
       "aceito": true
     },
     {
@@ -29807,7 +29807,7 @@
       "desc_sug": 267.26,
       "frete": 0.0,
       "total": 267.26,
-      "valor_real_fechado": 210.0,
+      "valor_real_fechado": 210,
       "aceito": false
     },
     {
@@ -29841,7 +29841,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": true
     },
     {
@@ -29875,7 +29875,7 @@
       "desc_sug": 252.51,
       "frete": 0.0,
       "total": 252.51,
-      "valor_real_fechado": 200.0,
+      "valor_real_fechado": 200,
       "aceito": false
     },
     {
@@ -29926,7 +29926,7 @@
       "desc_sug": 267.26,
       "frete": 0.0,
       "total": 267.26,
-      "valor_real_fechado": 150.0,
+      "valor_real_fechado": 150,
       "aceito": true
     },
     {
@@ -29943,7 +29943,7 @@
       "desc_sug": 177.23,
       "frete": 0.0,
       "total": 177.23,
-      "valor_real_fechado": 150.0,
+      "valor_real_fechado": 150,
       "aceito": true
     },
     {
@@ -29960,7 +29960,7 @@
       "desc_sug": 960.19,
       "frete": 0.0,
       "total": 960.19,
-      "valor_real_fechado": 560.0,
+      "valor_real_fechado": 560,
       "aceito": true
     },
     {
@@ -29977,7 +29977,7 @@
       "desc_sug": 120.81,
       "frete": 74.83,
       "total": 195.64,
-      "valor_real_fechado": 195.0,
+      "valor_real_fechado": 195,
       "aceito": true
     },
     {
@@ -29994,7 +29994,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -30011,7 +30011,7 @@
       "desc_sug": 344.85,
       "frete": 0.0,
       "total": 344.85,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30028,7 +30028,7 @@
       "desc_sug": 386.01,
       "frete": 0.0,
       "total": 386.01,
-      "valor_real_fechado": 350.0,
+      "valor_real_fechado": 350,
       "aceito": true
     },
     {
@@ -30045,7 +30045,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30062,7 +30062,7 @@
       "desc_sug": 255.23,
       "frete": 0.0,
       "total": 255.23,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30079,7 +30079,7 @@
       "desc_sug": 1017.02,
       "frete": 0.0,
       "total": 1017.02,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30130,7 +30130,7 @@
       "desc_sug": 370.23,
       "frete": 0.0,
       "total": 370.23,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30147,7 +30147,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": false
     },
     {
@@ -30164,7 +30164,7 @@
       "desc_sug": 370.23,
       "frete": 0.0,
       "total": 370.23,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -30181,7 +30181,7 @@
       "desc_sug": 201.17,
       "frete": 0.0,
       "total": 201.17,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30198,7 +30198,7 @@
       "desc_sug": 148.73,
       "frete": 0.0,
       "total": 148.73,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30215,7 +30215,7 @@
       "desc_sug": 386.64,
       "frete": 0.0,
       "total": 386.64,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": false
     },
     {
@@ -30232,7 +30232,7 @@
       "desc_sug": 1222.28,
       "frete": 0.0,
       "total": 1222.28,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30283,7 +30283,7 @@
       "desc_sug": 429.57,
       "frete": 0.0,
       "total": 429.57,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30317,7 +30317,7 @@
       "desc_sug": 267.26,
       "frete": 0.0,
       "total": 267.26,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30334,7 +30334,7 @@
       "desc_sug": 201.17,
       "frete": 182.31,
       "total": 383.48,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30351,7 +30351,7 @@
       "desc_sug": 208.93,
       "frete": 244.77,
       "total": 453.7,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30368,7 +30368,7 @@
       "desc_sug": 1376.12,
       "frete": 0.0,
       "total": 1376.12,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30385,7 +30385,7 @@
       "desc_sug": 0.0,
       "frete": 0.0,
       "total": 0.0,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30419,7 +30419,7 @@
       "desc_sug": 0.0,
       "frete": 0.0,
       "total": 0.0,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30436,7 +30436,7 @@
       "desc_sug": 1038.26,
       "frete": 0.0,
       "total": 1038.26,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30470,7 +30470,7 @@
       "desc_sug": 492.72,
       "frete": 0.0,
       "total": 492.72,
-      "valor_real_fechado": 350.0,
+      "valor_real_fechado": 350,
       "aceito": true
     },
     {
@@ -30487,7 +30487,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": true
     },
     {
@@ -30504,7 +30504,7 @@
       "desc_sug": 327.41,
       "frete": 363.48,
       "total": 690.89,
-      "valor_real_fechado": 400.0,
+      "valor_real_fechado": 400,
       "aceito": true
     },
     {
@@ -30521,7 +30521,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": true
     },
     {
@@ -30538,7 +30538,7 @@
       "desc_sug": 1222.28,
       "frete": 0.0,
       "total": 1222.28,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30572,7 +30572,7 @@
       "desc_sug": 173.65,
       "frete": 0.0,
       "total": 173.65,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": true
     },
     {
@@ -30589,7 +30589,7 @@
       "desc_sug": 218.28,
       "frete": 0.0,
       "total": 218.28,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30606,7 +30606,7 @@
       "desc_sug": 160.73,
       "frete": 104.21,
       "total": 264.94,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30623,7 +30623,7 @@
       "desc_sug": 343.15,
       "frete": 0.0,
       "total": 343.15,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -30640,7 +30640,7 @@
       "desc_sug": 187.63,
       "frete": 297.48,
       "total": 485.11,
-      "valor_real_fechado": 480.0,
+      "valor_real_fechado": 480,
       "aceito": true
     },
     {
@@ -30657,7 +30657,7 @@
       "desc_sug": 1097.19,
       "frete": 422.31,
       "total": 1519.5,
-      "valor_real_fechado": 500.0,
+      "valor_real_fechado": 500,
       "aceito": false
     },
     {
@@ -30674,7 +30674,7 @@
       "desc_sug": 492.72,
       "frete": 0.0,
       "total": 492.72,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": false
     },
     {
@@ -30691,7 +30691,7 @@
       "desc_sug": 1222.28,
       "frete": 0.0,
       "total": 1222.28,
-      "valor_real_fechado": 1200.0,
+      "valor_real_fechado": 1200,
       "aceito": false
     },
     {
@@ -30708,7 +30708,7 @@
       "desc_sug": 429.57,
       "frete": 0.0,
       "total": 429.57,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -30725,7 +30725,7 @@
       "desc_sug": 386.01,
       "frete": 0.0,
       "total": 386.01,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": false
     },
     {
@@ -30742,7 +30742,7 @@
       "desc_sug": 348.16,
       "frete": 0.0,
       "total": 348.16,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30759,7 +30759,7 @@
       "desc_sug": 386.64,
       "frete": 0.0,
       "total": 386.64,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": false
     },
     {
@@ -30776,7 +30776,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": true
     },
     {
@@ -30793,7 +30793,7 @@
       "desc_sug": 386.64,
       "frete": 0.0,
       "total": 386.64,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": true
     },
     {
@@ -30810,7 +30810,7 @@
       "desc_sug": 386.01,
       "frete": 0.0,
       "total": 386.01,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -30827,7 +30827,7 @@
       "desc_sug": 313.39,
       "frete": 0.0,
       "total": 313.39,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30844,7 +30844,7 @@
       "desc_sug": 267.26,
       "frete": 281.62,
       "total": 548.88,
-      "valor_real_fechado": 280.0,
+      "valor_real_fechado": 280,
       "aceito": true
     },
     {
@@ -30861,7 +30861,7 @@
       "desc_sug": 184.13,
       "frete": 276.89,
       "total": 461.02,
-      "valor_real_fechado": 310.0,
+      "valor_real_fechado": 310,
       "aceito": true
     },
     {
@@ -30878,7 +30878,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 190.0,
+      "valor_real_fechado": 190,
       "aceito": false
     },
     {
@@ -30895,7 +30895,7 @@
       "desc_sug": 492.72,
       "frete": 0.0,
       "total": 492.72,
-      "valor_real_fechado": 400.0,
+      "valor_real_fechado": 400,
       "aceito": true
     },
     {
@@ -30912,7 +30912,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30929,7 +30929,7 @@
       "desc_sug": 267.26,
       "frete": 0.0,
       "total": 267.26,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -30946,7 +30946,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -30963,7 +30963,7 @@
       "desc_sug": 386.64,
       "frete": 0.0,
       "total": 386.64,
-      "valor_real_fechado": 500.0,
+      "valor_real_fechado": 500,
       "aceito": true
     },
     {
@@ -30980,7 +30980,7 @@
       "desc_sug": 1097.19,
       "frete": 0.0,
       "total": 1097.19,
-      "valor_real_fechado": 500.0,
+      "valor_real_fechado": 500,
       "aceito": true
     },
     {
@@ -30997,7 +30997,7 @@
       "desc_sug": 370.23,
       "frete": 0.0,
       "total": 370.23,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": false
     },
     {
@@ -31014,7 +31014,7 @@
       "desc_sug": 343.15,
       "frete": 266.81,
       "total": 609.96,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -31031,7 +31031,7 @@
       "desc_sug": 95.6,
       "frete": 44.79,
       "total": 140.39,
-      "valor_real_fechado": 130.0,
+      "valor_real_fechado": 130,
       "aceito": false
     },
     {
@@ -31048,7 +31048,7 @@
       "desc_sug": 429.57,
       "frete": 0.0,
       "total": 429.57,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": true
     },
     {
@@ -31065,7 +31065,7 @@
       "desc_sug": 440.0,
       "frete": 0.0,
       "total": 440.0,
-      "valor_real_fechado": 400.0,
+      "valor_real_fechado": 400,
       "aceito": false
     },
     {
@@ -31082,7 +31082,7 @@
       "desc_sug": 181.22,
       "frete": 0.0,
       "total": 181.22,
-      "valor_real_fechado": 180.0,
+      "valor_real_fechado": 180,
       "aceito": false
     },
     {
@@ -31099,7 +31099,7 @@
       "desc_sug": 386.64,
       "frete": 0.0,
       "total": 386.64,
-      "valor_real_fechado": 300.0,
+      "valor_real_fechado": 300,
       "aceito": true
     },
     {
@@ -31116,7 +31116,7 @@
       "desc_sug": 184.13,
       "frete": 0.0,
       "total": 184.13,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -31133,7 +31133,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 200.0,
+      "valor_real_fechado": 200,
       "aceito": false
     },
     {
@@ -31150,7 +31150,7 @@
       "desc_sug": 187.63,
       "frete": 0.0,
       "total": 187.63,
-      "valor_real_fechado": 200.0,
+      "valor_real_fechado": 200,
       "aceito": false
     },
     {
@@ -31167,7 +31167,7 @@
       "desc_sug": 386.64,
       "frete": 0.0,
       "total": 386.64,
-      "valor_real_fechado": 250.0,
+      "valor_real_fechado": 250,
       "aceito": true
     },
     {
@@ -31184,7 +31184,7 @@
       "desc_sug": 125.09,
       "frete": 237.43,
       "total": 362.52,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -31218,7 +31218,7 @@
       "desc_sug": 122.75,
       "frete": 218.88,
       "total": 341.63,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 0,
       "aceito": false
     },
     {
@@ -31235,11 +31235,28 @@
       "desc_sug": 327.41,
       "frete": 0.0,
       "total": 327.41,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 300,
+      "aceito": false
+    },
+    {
+      "pedido": "702-2527025-2686625",
+      "data": "15/11/2026",
+      "ym": "2026-11",
+      "canal": "amazon",
+      "canal_raw": "Amazon",
+      "sku": "TI1664",
+      "valor_pedido": 1225.38,
+      "custo": 909.88,
+      "problema": "Avaria",
+      "pct_desc": 30,
+      "desc_sug": 272.96,
+      "frete": 0.0,
+      "total": 272.96,
+      "valor_real_fechado": 0,
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-11-30T15:37:37.202149-03:00",
+  "descontosUpdatedAt": "2026-11-30T16:07:59.779577-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -31760,13 +31777,13 @@
     },
     "2026-11": {
       "amazon": {
-        "count": 33,
+        "count": 34,
         "countAceito": 15,
-        "descontoTotal": 8160.0,
-        "custoTotal": 47272.05,
-        "valorPedidoTotal": 59265.44,
-        "pctDescontoSobreCusto": 17.26,
-        "pctDescontoSobreVenda": 13.77,
+        "descontoTotal": 8460.0,
+        "custoTotal": 48181.93,
+        "valorPedidoTotal": 60490.82,
+        "pctDescontoSobreCusto": 17.56,
+        "pctDescontoSobreVenda": 13.99,
         "vendaTotalCanal": 0,
         "pctDescontoSobreVendaCanal": 0
       },
