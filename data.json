@@ -6403,6 +6403,45 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918702",
+      "d": "01/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "Comprou Errado",
+      "sk": "TI1881",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1599.0
+    },
+    {
+      "n": "99918701",
+      "d": "01/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": null,
+      "sk": "TI1562",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Envio de Produto",
+      "st": "Novo",
+      "vl": 1463.0
+    },
+    {
+      "n": "99918700",
+      "d": "01/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Recusa por Avaria da Transportadora",
+      "sk": "TI1562",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Atendimento SAC",
+      "st": "Novo",
+      "vl": 2080.61
+    },
+    {
       "n": "99918698",
       "d": "01/12/2026",
       "ym": "2026-12",
@@ -6437,7 +6476,7 @@
       "sk": "TI1121",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1560.9
     },
@@ -6880,7 +6919,7 @@
       "tr": "Alfa Transportes",
       "pr": "—",
       "gr": "Atendimento SAC",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 0.0
     },
     {
@@ -6921,19 +6960,6 @@
       "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1735.22
-    },
-    {
-      "n": "99918658",
-      "d": "29/11/2026",
-      "ym": "2026-11",
-      "lj": "Amazon",
-      "pb": "Arrependimento",
-      "sk": "TI1603",
-      "tr": "Brasil Web",
-      "pr": "—",
-      "gr": "Atendimento SAC",
-      "st": "Novo",
-      "vl": 1555.4
     },
     {
       "n": "99918657",
@@ -7101,7 +7127,7 @@
       "tr": "Rio Express",
       "pr": "—",
       "gr": "Atendimento SAC",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 774.0
     },
     {
@@ -7908,7 +7934,7 @@
       "pr": "—",
       "gr": "Atendimento SAC",
       "st": "Pendente",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918579",
@@ -8374,8 +8400,8 @@
       "sk": "TI1603",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Envio de Produto",
-      "st": "Pendente",
+      "gr": "Débitos Transportadoras",
+      "st": "Novo",
       "vl": 1555.4
     },
     {
@@ -9076,22 +9102,9 @@
       "sk": "TI1690",
       "tr": "Rio Express",
       "pr": "—",
-      "gr": "Atendimento SAC",
-      "st": "Pendente",
+      "gr": "Monitoramento Devolução",
+      "st": "Novo",
       "vl": 1638.89
-    },
-    {
-      "n": "99918467",
-      "d": "16/11/2026",
-      "ym": "2026-11",
-      "lj": "Amazon",
-      "pb": null,
-      "sk": "Fogão a Gás Dako Magister Inox Style 4 Bocas Mesa Inox - Bivolt",
-      "tr": "Rio Express",
-      "pr": "—",
-      "gr": "Envio de Produto",
-      "st": "Pendente",
-      "vl": 1149.9
     },
     {
       "n": "99918466",
@@ -12367,7 +12380,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1032.04
+      "vl": 1032.4
     },
     {
       "n": "99917358",
@@ -12666,7 +12679,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1691.06
+      "vl": 1691.6
     },
     {
       "n": "99917016",
@@ -13160,7 +13173,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1695.9
+      "vl": 1695.09
     },
     {
       "n": "99916268",
@@ -14031,7 +14044,7 @@
       "pr": "—",
       "gr": "Financeiro Standby",
       "st": "Novo",
-      "vl": 1803.03
+      "vl": 1803.3
     },
     {
       "n": "99914760",
@@ -14954,7 +14967,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1661.8
+      "vl": 1661.08
     },
     {
       "n": "99913106",
@@ -19702,7 +19715,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-01T14:08:30.365174-03:00",
+  "ticketsRawUpdatedAt": "2026-12-01T15:08:20.666143-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -30895,7 +30908,7 @@
       "frete": 0.0,
       "total": 348.16,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "701-2188353-7590628",
@@ -31184,7 +31197,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-6193902-4825059",
@@ -31269,7 +31282,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-4119527-3001046",
@@ -31456,7 +31469,7 @@
       "frete": 0.0,
       "total": 187.63,
       "valor_real_fechado": 180.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "701-9463118-6165013",
@@ -31490,10 +31503,44 @@
       "frete": 0.0,
       "total": 343.15,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
+    },
+    {
+      "pedido": "2000019671689146",
+      "data": "20/11/2026",
+      "ym": "2026-11",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1514",
+      "valor_pedido": 1849.9,
+      "custo": 1286.69,
+      "problema": "Avaria",
+      "pct_desc": 30,
+      "desc_sug": 386.01,
+      "frete": 0.0,
+      "total": 386.01,
+      "valor_real_fechado": 0.0,
+      "aceito": true
+    },
+    {
+      "pedido": "2000019627445650",
+      "data": "17/11/2026",
+      "ym": "2026-11",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1667",
+      "valor_pedido": 882.9,
+      "custo": 613.76,
+      "problema": "Avaria",
+      "pct_desc": 30,
+      "desc_sug": 184.13,
+      "frete": 0.0,
+      "total": 184.13,
+      "valor_real_fechado": 0.0,
+      "aceito": true
     }
   ],
-  "descontosUpdatedAt": "2026-12-01T14:38:43.944566-03:00",
+  "descontosUpdatedAt": "2026-12-01T15:08:20.666143-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -32015,7 +32062,7 @@
     "2026-11": {
       "amazon": {
         "count": 38,
-        "countAceito": 16,
+        "countAceito": 18,
         "descontoTotal": 9120.0,
         "custoTotal": 51810.75,
         "valorPedidoTotal": 65057.22,
@@ -32025,19 +32072,19 @@
         "pctDescontoSobreVendaCanal": 0
       },
       "mercadolivre": {
-        "count": 23,
-        "countAceito": 14,
+        "count": 25,
+        "countAceito": 18,
         "descontoTotal": 2488.32,
-        "custoTotal": 30417.41,
-        "valorPedidoTotal": 45638.34,
-        "pctDescontoSobreCusto": 8.18,
-        "pctDescontoSobreVenda": 5.45,
+        "custoTotal": 32317.86,
+        "valorPedidoTotal": 48371.14,
+        "pctDescontoSobreCusto": 7.7,
+        "pctDescontoSobreVenda": 5.14,
         "vendaTotalCanal": 0,
         "pctDescontoSobreVendaCanal": 0
       },
       "shopee": {
         "count": 2,
-        "countAceito": 1,
+        "countAceito": 2,
         "descontoTotal": 610.0,
         "custoTotal": 1103.42,
         "valorPedidoTotal": 2009.25,
