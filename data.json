@@ -31178,7 +31178,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-4119527-3001046",
@@ -31436,7 +31436,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-01T15:38:37.440248-03:00",
+  "descontosUpdatedAt": "2026-12-01T16:40:02.551203-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -31969,7 +31969,7 @@
       },
       "mercadolivre": {
         "count": 25,
-        "countAceito": 14,
+        "countAceito": 15,
         "descontoTotal": 2488.32,
         "custoTotal": 32317.86,
         "valorPedidoTotal": 48371.14,
