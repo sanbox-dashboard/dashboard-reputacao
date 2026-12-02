@@ -6996,7 +6996,7 @@
       "sk": "TI1850",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 835.9
     },
@@ -7239,7 +7239,7 @@
       "d": "27/11/2026",
       "ym": "2026-11",
       "lj": "Magalu",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1695",
       "tr": "Total Express",
       "pr": "—",
@@ -7434,7 +7434,7 @@
       "d": "27/11/2026",
       "ym": "2026-11",
       "lj": "Amazon",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1563",
       "tr": "Total Express",
       "pr": "—",
@@ -8760,7 +8760,7 @@
       "d": "18/11/2026",
       "ym": "2026-11",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1565",
       "tr": "Total Express",
       "pr": "—",
@@ -8959,8 +8959,8 @@
       "sk": "TI1550",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
-      "st": "Pendente",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 736.0
     },
     {
@@ -9228,7 +9228,7 @@
       "d": "13/11/2026",
       "ym": "2026-11",
       "lj": "Amazon",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1556",
       "tr": "Total Express",
       "pr": "—",
@@ -9488,7 +9488,7 @@
       "d": "10/11/2026",
       "ym": "2026-11",
       "lj": "Casas Bahia/Via Varejo",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1090",
       "tr": "Total Express",
       "pr": "—",
@@ -9644,7 +9644,7 @@
       "d": "09/11/2026",
       "ym": "2026-11",
       "lj": "Casas Bahia/Via Varejo",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1332",
       "tr": "Total Express",
       "pr": "—",
@@ -9709,7 +9709,7 @@
       "d": "06/11/2026",
       "ym": "2026-11",
       "lj": "Casas Bahia/Via Varejo",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1563",
       "tr": "Total Express",
       "pr": "—",
@@ -9800,7 +9800,7 @@
       "d": "05/11/2026",
       "ym": "2026-11",
       "lj": "Amazon",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI668",
       "tr": "Total Express",
       "pr": "—",
@@ -10112,12 +10112,12 @@
       "d": "30/10/2026",
       "ym": "2026-10",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1563",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Em andamento",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 725.08
     },
     {
@@ -10138,7 +10138,7 @@
       "d": "30/10/2026",
       "ym": "2026-10",
       "lj": "Casas Bahia/Via Varejo",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1556",
       "tr": "Total Express",
       "pr": "—",
@@ -10385,7 +10385,7 @@
       "d": "27/10/2026",
       "ym": "2026-10",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI838",
       "tr": "Total Express",
       "pr": "—",
@@ -10866,7 +10866,7 @@
       "d": "19/10/2026",
       "ym": "2026-10",
       "lj": "Loja Sanbox",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "SS001OUT",
       "tr": "Total Express",
       "pr": "—",
@@ -11152,7 +11152,7 @@
       "d": "07/10/2026",
       "ym": "2026-10",
       "lj": "Shopee",
-      "pb": "Cliente Desconhece a Compra ",
+      "pb": "Cliente Desconhece a Compra",
       "sk": "TI1571",
       "tr": "Alfa Transportes",
       "pr": "—",
@@ -11308,7 +11308,7 @@
       "d": "01/10/2026",
       "ym": "2026-10",
       "lj": "Amazon",
-      "pb": "Prazo de Retirada Expirado ",
+      "pb": "Prazo de Retirada Expirado",
       "sk": "TI1078",
       "tr": "Total Express",
       "pr": "—",
@@ -12023,7 +12023,7 @@
       "d": "25/08/2026",
       "ym": "2026-08",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1378",
       "tr": "Total Express",
       "pr": "—",
@@ -12270,7 +12270,7 @@
       "d": "05/08/2026",
       "ym": "2026-08",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora ",
+      "pb": "Não entregue pela Transportadora",
       "sk": "TI1276/TI287-1",
       "tr": "Alfa Transportes",
       "pr": "—",
@@ -12335,7 +12335,7 @@
       "d": "28/07/2026",
       "ym": "2026-07",
       "lj": "Amazon",
-      "pb": "Cliente Desconhece a Compra ",
+      "pb": "Cliente Desconhece a Compra",
       "sk": "TI516",
       "tr": "Total Express",
       "pr": "—",
@@ -12946,7 +12946,7 @@
       "d": "20/05/2026",
       "ym": "2026-05",
       "lj": "Shopee",
-      "pb": "Cliente Desconhece a Compra ",
+      "pb": "Cliente Desconhece a Compra",
       "sk": "SS002",
       "tr": "Total Express",
       "pr": "—",
@@ -14510,7 +14510,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -14653,7 +14653,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17188,7 +17188,7 @@
       "sk": "TI693  1 unidade",
       "tr": "Correios",
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17240,7 +17240,7 @@
       "sk": "TI824  1 unidade",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17318,7 +17318,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17461,7 +17461,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17474,7 +17474,7 @@
       "sk": "",
       "tr": "Correios",
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17500,7 +17500,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17513,7 +17513,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17526,7 +17526,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17539,7 +17539,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17552,7 +17552,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17565,7 +17565,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17578,7 +17578,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17591,7 +17591,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17604,7 +17604,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17617,7 +17617,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17630,7 +17630,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17643,7 +17643,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17656,7 +17656,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17669,7 +17669,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17682,7 +17682,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17695,7 +17695,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17708,7 +17708,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17721,7 +17721,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17734,7 +17734,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17747,7 +17747,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17760,7 +17760,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17773,7 +17773,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17786,7 +17786,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17799,7 +17799,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17812,7 +17812,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17825,7 +17825,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17838,7 +17838,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17851,7 +17851,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17864,7 +17864,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17877,7 +17877,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17890,7 +17890,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17903,7 +17903,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17916,7 +17916,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17929,7 +17929,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17942,7 +17942,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17955,7 +17955,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17968,7 +17968,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -17981,7 +17981,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18007,7 +18007,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18020,7 +18020,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18033,7 +18033,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18046,7 +18046,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18059,7 +18059,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18072,7 +18072,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18085,7 +18085,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18098,7 +18098,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18111,7 +18111,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18124,7 +18124,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18137,7 +18137,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18150,7 +18150,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18163,7 +18163,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18176,7 +18176,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18189,7 +18189,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18202,7 +18202,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18215,7 +18215,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18228,7 +18228,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18241,7 +18241,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18254,7 +18254,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18267,7 +18267,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18280,7 +18280,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18293,7 +18293,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18306,7 +18306,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18319,7 +18319,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18332,7 +18332,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18345,7 +18345,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18358,7 +18358,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18371,7 +18371,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18384,7 +18384,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18397,7 +18397,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18410,7 +18410,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18423,7 +18423,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18436,7 +18436,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18462,7 +18462,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18475,7 +18475,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18488,7 +18488,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18501,7 +18501,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18514,7 +18514,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18527,7 +18527,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18540,7 +18540,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18553,7 +18553,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18566,7 +18566,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18579,7 +18579,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18592,7 +18592,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18605,7 +18605,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18618,7 +18618,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18631,7 +18631,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18644,7 +18644,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18657,7 +18657,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18670,7 +18670,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18683,7 +18683,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18696,7 +18696,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18709,7 +18709,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18722,7 +18722,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18735,7 +18735,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18748,7 +18748,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18761,7 +18761,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18774,7 +18774,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18787,7 +18787,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18800,7 +18800,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18813,7 +18813,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18826,7 +18826,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18839,7 +18839,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18852,7 +18852,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18865,7 +18865,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18878,7 +18878,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18891,7 +18891,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18904,7 +18904,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18917,7 +18917,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18930,7 +18930,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18943,7 +18943,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18956,7 +18956,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18969,7 +18969,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18982,7 +18982,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -18995,7 +18995,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19008,7 +19008,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19021,7 +19021,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19034,7 +19034,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19047,7 +19047,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19060,7 +19060,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19073,7 +19073,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19099,7 +19099,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19112,7 +19112,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19138,7 +19138,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19151,7 +19151,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19164,7 +19164,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19177,7 +19177,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19190,7 +19190,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19203,7 +19203,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19216,7 +19216,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19229,7 +19229,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19242,7 +19242,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19294,7 +19294,7 @@
       "sk": "",
       "tr": null,
       "pr": "—",
-      "gr": null,
+      "gr": "",
       "st": "Novo",
       "vl": 0.0
     },
@@ -19364,7 +19364,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-02T17:08:35.614550-03:00",
+  "ticketsRawUpdatedAt": "2026-12-02T19:16:34.360725-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
