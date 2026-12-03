@@ -30739,7 +30739,7 @@
       "frete": 0.0,
       "total": 348.16,
       "valor_real_fechado": 0.0,
-      "aceito": true
+      "aceito": false
     },
     {
       "pedido": "701-2188353-7590628",
@@ -31028,7 +31028,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": true
+      "aceito": false
     },
     {
       "pedido": "702-6193902-4825059",
@@ -31368,7 +31368,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": true
+      "aceito": false
     },
     {
       "pedido": "2000015984855067",
@@ -31490,7 +31490,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-03T10:08:14.634243-03:00",
+  "descontosUpdatedAt": "2026-12-03T13:39:00.891687-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -32023,7 +32023,7 @@
       },
       "mercadolivre": {
         "count": 28,
-        "countAceito": 19,
+        "countAceito": 17,
         "descontoTotal": 2938.32,
         "custoTotal": 34221.21,
         "valorPedidoTotal": 51593.15,
@@ -32034,7 +32034,7 @@
       },
       "shopee": {
         "count": 2,
-        "countAceito": 2,
+        "countAceito": 1,
         "descontoTotal": 610.0,
         "custoTotal": 1103.42,
         "valorPedidoTotal": 2009.25,
