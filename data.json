@@ -6611,6 +6611,19 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918781",
+      "d": "07/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "RMA",
+      "sk": "SS002",
+      "tr": "Correios",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 762.32
+    },
+    {
       "n": "99918780",
       "d": "07/12/2026",
       "ym": "2026-12",
@@ -6634,7 +6647,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1335.04
+      "vl": 1335.4
     },
     {
       "n": "99918778",
@@ -6803,7 +6816,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1501.8
+      "vl": 1501.08
     },
     {
       "n": "99918765",
@@ -7323,7 +7336,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1895.07
+      "vl": 1895.7
     },
     {
       "n": "99918723",
@@ -8141,7 +8154,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 862.32
     },
     {
@@ -8366,19 +8379,6 @@
       "vl": 774.0
     },
     {
-      "n": "99918628",
-      "d": "26/11/2026",
-      "ym": "2026-11",
-      "lj": "Mercado Livre",
-      "pb": "Arrependimento",
-      "sk": "TI1432",
-      "tr": "Mercado Envios",
-      "pr": "—",
-      "gr": "Financeiro (Cancelamento indevido)",
-      "st": "Pendente",
-      "vl": 289.9
-    },
-    {
       "n": "99918627",
       "d": "26/11/2026",
       "ym": "2026-11",
@@ -8465,7 +8465,7 @@
       "sk": "TI1602",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1149.9
     },
@@ -8479,7 +8479,7 @@
       "tr": "Rio Express",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 1399.88
     },
     {
@@ -9625,19 +9625,6 @@
       "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1149.9
-    },
-    {
-      "n": "99918492",
-      "d": "17/11/2026",
-      "ym": "2026-11",
-      "lj": "Mercado Livre",
-      "pb": "RMA",
-      "sk": "TI1660",
-      "tr": "Mercado Envios",
-      "pr": "—",
-      "gr": "Financeiro (Cancelamento indevido)",
-      "st": "Novo",
-      "vl": 1209.9
     },
     {
       "n": "99918491",
@@ -10937,7 +10924,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Em andamento",
-      "vl": 1385.9
+      "vl": 1385.09
     },
     {
       "n": "99918209",
@@ -12640,7 +12627,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1424.9
+      "vl": 1424.09
     },
     {
       "n": "99917015",
@@ -14486,7 +14473,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Pendente",
-      "vl": 1000.9
+      "vl": 1000.09
     },
     {
       "n": "99914206",
@@ -19663,7 +19650,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-07T12:08:32.040800-03:00",
+  "ticketsRawUpdatedAt": "2026-12-07T13:08:15.233702-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -31332,7 +31319,7 @@
       "frete": 218.88,
       "total": 341.63,
       "valor_real_fechado": 300.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-9486403-9119432",
@@ -31911,9 +31898,26 @@
       "total": 386.01,
       "valor_real_fechado": 300.0,
       "aceito": false
+    },
+    {
+      "pedido": "2000019802173030",
+      "data": "26/11/2026",
+      "ym": "2026-11",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1607",
+      "valor_pedido": 2055.9,
+      "custo": 1307.34,
+      "problema": "Avaria",
+      "pct_desc": 30,
+      "desc_sug": 392.2,
+      "frete": 0.0,
+      "total": 392.2,
+      "valor_real_fechado": 0.0,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-07T12:38:44.765124-03:00",
+  "descontosUpdatedAt": "2026-12-07T13:08:15.233702-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -32445,13 +32449,13 @@
         "pctDescontoSobreVendaCanal": 0
       },
       "mercadolivre": {
-        "count": 37,
-        "countAceito": 22,
+        "count": 38,
+        "countAceito": 23,
         "descontoTotal": 4028.32,
-        "custoTotal": 42747.43,
-        "valorPedidoTotal": 64563.86,
-        "pctDescontoSobreCusto": 9.42,
-        "pctDescontoSobreVenda": 6.24,
+        "custoTotal": 44054.77,
+        "valorPedidoTotal": 66619.76,
+        "pctDescontoSobreCusto": 9.14,
+        "pctDescontoSobreVenda": 6.05,
         "vendaTotalCanal": 0,
         "pctDescontoSobreVendaCanal": 0
       },
