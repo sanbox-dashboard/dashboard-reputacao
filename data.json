@@ -6659,6 +6659,58 @@
         "solicitacaoDevolucaoVermelho": 1,
         "solicitacaoDevolucao": 1
       }
+    },
+    "2026-12-09": {
+      "mercadolivre": {
+        "metrics": {},
+        "ts": "2026-12-09T09:47:30.325179-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 8,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 0,
+        "solicitacaoDevolucao": 0
+      },
+      "amazon": {
+        "metrics": {},
+        "ts": "2026-12-09T09:47:30.325179-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 0,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 0,
+        "solicitacaoDevolucao": 0
+      },
+      "magalu": {
+        "metrics": {},
+        "ts": "2026-12-09T09:47:30.325179-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 2,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 0,
+        "solicitacaoDevolucao": 0
+      },
+      "casasbahia": {
+        "metrics": {},
+        "ts": "2026-12-09T09:47:30.325179-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 1,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 0,
+        "solicitacaoDevolucao": 0
+      },
+      "shopee": {
+        "metrics": {},
+        "ts": "2026-12-09T09:47:30.325179-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 0,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 1,
+        "solicitacaoDevolucao": 1
+      }
     }
   },
   "ticketsRaw": [
@@ -10545,8 +10597,8 @@
       "sk": "TI1527",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "gr": "Casos Críticos",
+      "st": "Novo",
       "vl": 945.9
     },
     {
@@ -10818,8 +10870,8 @@
       "sk": "TI1276",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "gr": "Casos Críticos",
+      "st": "Novo",
       "vl": 0.0
     },
     {
@@ -11403,8 +11455,8 @@
       "sk": "TI1667",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "gr": "Casos Críticos",
+      "st": "Novo",
       "vl": 1019.9
     },
     {
@@ -11806,8 +11858,8 @@
       "sk": "TI1525",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "gr": "Casos Críticos",
+      "st": "Novo",
       "vl": 967.9
     },
     {
@@ -20053,7 +20105,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-08T19:38:28.210451-03:00",
+  "ticketsRawUpdatedAt": "2026-12-09T09:47:30.325179-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
