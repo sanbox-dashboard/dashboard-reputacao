@@ -6683,10 +6683,10 @@
       },
       "magalu": {
         "metrics": {},
-        "ts": "2026-12-09T18:08:03.070383-03:00",
+        "ts": "2026-12-09T18:38:25.394403-03:00",
         "tickets": 0,
         "sacForaPrazo": 0,
-        "casosCriticos": 0,
+        "casosCriticos": 1,
         "solicitacaoDevolucaoAmarelo": 0,
         "solicitacaoDevolucaoVermelho": 0,
         "solicitacaoDevolucao": 0
