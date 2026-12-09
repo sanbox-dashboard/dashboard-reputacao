@@ -33046,8 +33046,8 @@
         "valorPedidoTotal": 77381.22,
         "pctDescontoSobreCusto": 20.54,
         "pctDescontoSobreVenda": 13.31,
-        "vendaTotalCanal": 1524337.2,
-        "pctDescontoSobreVendaCanal": 0.6759
+        "vendaTotalCanal": 3274006.28,
+        "pctDescontoSobreVendaCanal": 0.3147
       },
       "shopee": {
         "count": 5,
@@ -33057,8 +33057,8 @@
         "valorPedidoTotal": 11241.88,
         "pctDescontoSobreCusto": 24.58,
         "pctDescontoSobreVenda": 16.72,
-        "vendaTotalCanal": 501335.65,
-        "pctDescontoSobreVendaCanal": 0.375
+        "vendaTotalCanal": 783839.06,
+        "pctDescontoSobreVendaCanal": 0.2398
       },
       "amazon": {
         "count": 9,
@@ -33068,8 +33068,8 @@
         "valorPedidoTotal": 19178.06,
         "pctDescontoSobreCusto": 12.03,
         "pctDescontoSobreVenda": 9.13,
-        "vendaTotalCanal": 766824.12,
-        "pctDescontoSobreVendaCanal": 0.2282
+        "vendaTotalCanal": 959797.01,
+        "pctDescontoSobreVendaCanal": 0.1823
       },
       "magalu": {
         "count": 2,
@@ -33079,8 +33079,8 @@
         "valorPedidoTotal": 3155.1,
         "pctDescontoSobreCusto": 16.37,
         "pctDescontoSobreVenda": 11.09,
-        "vendaTotalCanal": 219676.58,
-        "pctDescontoSobreVendaCanal": 0.1593
+        "vendaTotalCanal": 534925.63,
+        "pctDescontoSobreVendaCanal": 0.0654
       },
       "casasbahia": {
         "count": 1,
@@ -33090,8 +33090,8 @@
         "valorPedidoTotal": 854.73,
         "pctDescontoSobreCusto": 32.28,
         "pctDescontoSobreVenda": 22.81,
-        "vendaTotalCanal": 237797.56,
-        "pctDescontoSobreVendaCanal": 0.082
+        "vendaTotalCanal": 497179.65,
+        "pctDescontoSobreVendaCanal": 0.0392
       }
     },
     "2026-11": {
@@ -33103,8 +33103,8 @@
         "valorPedidoTotal": 92095.5,
         "pctDescontoSobreCusto": 18.78,
         "pctDescontoSobreVenda": 14.91,
-        "vendaTotalCanal": 0,
-        "pctDescontoSobreVendaCanal": 0
+        "vendaTotalCanal": 8930593.19,
+        "pctDescontoSobreVendaCanal": 0.1537
       },
       "mercadolivre": {
         "count": 44,
@@ -33114,8 +33114,8 @@
         "valorPedidoTotal": 80816.66,
         "pctDescontoSobreCusto": 8.92,
         "pctDescontoSobreVenda": 5.97,
-        "vendaTotalCanal": 0,
-        "pctDescontoSobreVendaCanal": 0
+        "vendaTotalCanal": 4179971.52,
+        "pctDescontoSobreVendaCanal": 0.1155
       },
       "shopee": {
         "count": 2,
@@ -33125,8 +33125,8 @@
         "valorPedidoTotal": 2009.25,
         "pctDescontoSobreCusto": 55.28,
         "pctDescontoSobreVenda": 30.36,
-        "vendaTotalCanal": 0,
-        "pctDescontoSobreVendaCanal": 0
+        "vendaTotalCanal": 721020.28,
+        "pctDescontoSobreVendaCanal": 0.0846
       },
       "magalu": {
         "count": 2,
@@ -33136,8 +33136,8 @@
         "valorPedidoTotal": 2546.0,
         "pctDescontoSobreCusto": 23.51,
         "pctDescontoSobreVenda": 15.71,
-        "vendaTotalCanal": 0,
-        "pctDescontoSobreVendaCanal": 0
+        "vendaTotalCanal": 544989.13,
+        "pctDescontoSobreVendaCanal": 0.0734
       }
     }
   },
@@ -33238,12 +33238,12 @@
       "outros": 69461.35
     },
     "2026-10": {
-      "amazon": 766824.12,
-      "shopee": 501335.65,
-      "mercadolivre": 1524337.2,
-      "magalu": 219676.58,
-      "casasbahia": 237797.56,
-      "outros": 12437.88
+      "mercadolivre": 3274006.28,
+      "casasbahia": 497179.65,
+      "shopee": 783839.06,
+      "amazon": 959797.01,
+      "magalu": 534925.63,
+      "outros": 72985.03
     },
     "2026-09": {
       "mercadolivre": 3350165.18,
@@ -33252,8 +33252,24 @@
       "casasbahia": 1034897.48,
       "magalu": 562374.4,
       "outros": 116928.14
+    },
+    "2026-11": {
+      "mercadolivre": 4179971.52,
+      "shopee": 721020.28,
+      "amazon": 8930593.19,
+      "casasbahia": 441221.58,
+      "magalu": 544989.13,
+      "outros": 76779.28
+    },
+    "2026-12": {
+      "shopee": 642862.16,
+      "casasbahia": 173737.03,
+      "mercadolivre": 1157604.28,
+      "amazon": 173827.97,
+      "magalu": 197775.63,
+      "outros": 19966.8
     }
   },
-  "vendasByCanalMesUpdatedAt": "2026-10-13T12:58:05.723Z",
-  "vendasByCanalMesSource": "KONDADO gviz (extração direta) — 13/10/2026"
+  "vendasByCanalMesUpdatedAt": "2026-12-09T06:15:06.968675-03:00",
+  "vendasByCanalMesSource": "KONDADO via API Google Sheets (tinyerp_pedidos_detalhes) — out/nov/dez recalculados em 09/12/2026"
 }
