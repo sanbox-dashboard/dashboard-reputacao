@@ -124,7 +124,24 @@ def main():
     sem_sku = sum(1 for v in tickets.values() if not v[3])
 
     # ---- Vendas KONDADO itens (B=SKU, C=descrição, E=qtd, J=situação, L=data) ----
+    # O KONDADO esvazia e recarrega a aba durante a sincronização (~2 min): espera estabilizar
+    # e não grava nada se vier incompleta (senão o mês vivo seria sobrescrito com zero).
+    import time
+    minimo = int(prev.get('linhasItens', 0) * 0.9) or 20000
     it = get(KONDADO, 'tinyerp_pedidos_detalhes_itens!A:L')
+    for _ in range(12):
+        if len(it) >= minimo:
+            time.sleep(30)
+            it2 = get(KONDADO, 'tinyerp_pedidos_detalhes_itens!A:L')
+            if len(it2) == len(it):
+                break
+            it = it2
+        else:
+            time.sleep(30)
+            it = get(KONDADO, 'tinyerp_pedidos_detalhes_itens!A:L')
+    else:
+        print(f'ABORTADO: aba de itens instável/incompleta ({len(it)} linhas, mínimo {minimo}). Nada gravado.')
+        sys.exit(2)
     hoje = date.fromisoformat(os.environ['PV_HOJE']) if os.environ.get('PV_HOJE') else datetime.now(ZoneInfo('America/Sao_Paulo')).date()  # PV_HOJE só para teste
     m_ant = (hoje.replace(day=1) - __import__('datetime').timedelta(days=1)).strftime('%Y-%m')
     VIVOS = {hoje.strftime('%Y-%m'), m_ant}       # recalculados; o resto fica congelado
@@ -189,6 +206,7 @@ def main():
     agora = datetime.now(ZoneInfo('America/Sao_Paulo'))
     out = {
         'versao': 1,
+        'linhasItens': len(it),
         'desde': DESDE.isoformat(),
         'updatedAt': agora.isoformat(timespec='seconds'),
         'fontes': {

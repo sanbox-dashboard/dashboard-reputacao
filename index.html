@@ -547,7 +547,7 @@
       <div class="tickets-card"><h3>Tipos de problema mais frequentes</h3><div class="ch">Coluna AJ · problema_do_produto</div><div class="cv tall"><canvas id="chProb"></canvas></div></div>
       <div class="tickets-card"><h3>SKUs com mais problemas</h3><div class="ch">Coluna AP · sem o conteúdo entre parênteses</div><div class="cv tall"><canvas id="chSku"></canvas></div></div>
       <div class="tickets-card"><h3>Tickets por Loja / Marketplace</h3><div class="ch">Coluna X</div><div class="cv"><canvas id="chLoja"></canvas></div></div>
-      <div class="tickets-card"><h3>Tickets por Transportadora</h3><div class="ch">Quantidade · % no topo = tickets do mês ÷ pedidos da transportadora no MESMO mês</div><div class="cv tall"><canvas id="chTransp"></canvas></div></div>
+      <div class="tickets-card"><h3>Tickets por Transportadora</h3><div class="ch" id="chTranspSub">Barras = tickets abertos no filtro · % no topo = tickets ligados aos pedidos do mês ÷ pedidos da transportadora no mesmo mês (mês do pedido)</div><div class="cv tall"><canvas id="chTransp"></canvas></div></div>
       <div class="tickets-card full"><h3>Top SKUs no filtro atual</h3><div class="ch">Quantidade, principal problema e produto associado</div>
         <table><thead><tr><th>SKU</th><th class="num">Qtd</th><th>Principal problema</th><th>Produto</th></tr></thead><tbody id="ticketsTbody"></tbody></table>
       </div>
@@ -1027,7 +1027,7 @@ const ACTIVE_TAB_KEY = 'dashboard-reputacao-tab';
 // Versão do schema — apenas marcação, NÃO apaga mais dados locais (pra não perder
 // nada que ainda não foi sincronizado). O "GitHub é canônico" agora vem da init logic.
 const SCHEMA_VERSION = '42';
-const APP_VERSION = '48.2';  // mostra no rodapé pra você confirmar que a máquina está rodando a versão certa
+const APP_VERSION = '48.3';  // mostra no rodapé pra você confirmar que a máquina está rodando a versão certa
 const SCHEMA_KEY = 'dashboard-reputacao-schema';
 try{ localStorage.setItem(SCHEMA_KEY, SCHEMA_VERSION); }catch(e){}
 console.log('%c[Dashboard Reputação] v' + APP_VERSION + ' carregado às ' + new Date().toLocaleTimeString('pt-BR'), 'color:#3b82f6;font-weight:bold;font-size:14px');
@@ -2883,6 +2883,64 @@ function tProdFor(rows, sku){
   const r = rows.find(r => r.sk===sku && r.pr);
   return r ? r.pr : '—';
 }
+// ---- Envios por transportadora (envios-transp.json) — carregado uma vez por sessão ----
+const ENVIOS_TRANSP_URL = 'https://raw.githubusercontent.com/sanbox-dashboard/dashboard-reputacao/main/envios-transp.json';
+let ENVIOS_TRANSP = null, enviosTranspStatus = 'idle';
+function loadEnviosTransp(){
+  if(enviosTranspStatus !== 'idle') return;
+  enviosTranspStatus = 'loading';
+  fetch(ENVIOS_TRANSP_URL + '?_=' + Date.now(), {cache:'no-store'})
+    .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(j => { ENVIOS_TRANSP = j; enviosTranspStatus = 'ok'; if(typeof ticketsRender === 'function') ticketsRender(); })
+    .catch(e => { console.warn('[Tickets x Transportadora] envios-transp.json:', e.message); enviosTranspStatus = 'erro'; });
+}
+// Barras de tickets com o % (mês do pedido) desenhado no topo
+function tMkBarTransp(id, labels, data, pctLabels, pctInfo, color, mesesRef){
+  if(ticketsCharts[id]) ticketsCharts[id].destroy();
+  const ctx = document.getElementById(id);
+  if(!ctx) return;
+  const per = mesesRef.length === 1 ? tMLabel(mesesRef[0]) : 'meses com pedidos gravados';
+  ticketsCharts[id] = new Chart(ctx, {
+    type: 'bar',
+    data: {labels, datasets:[{data, backgroundColor: color || ticketsColors.primary, borderRadius:5, maxBarThickness:42}]},
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      layout: {padding: {top: 22}},
+      plugins: {
+        legend: {display: false},
+        tooltip: {backgroundColor: '#1a2233', callbacks: {
+          label: c => ` ${c.parsed.y} tickets abertos no filtro`,
+          afterLabel: c => {
+            const x = pctInfo[c.dataIndex];
+            if(!x) return ' sem pedidos dessa transportadora gravados para calcular o %';
+            return ` ${pctLabels[c.dataIndex]} = ${x.n} tickets de pedidos de ${per} ÷ ${x.d.toLocaleString('pt-BR')} pedidos`;
+          }
+        }}
+      },
+      scales: {
+        x: {ticks:{color:'#6b7280', font:{size:10}, maxRotation:45, minRotation:30}, grid:{display:false}},
+        y: {ticks:{color:'#6b7280', font:{size:11}}, grid:{color:'#e3e7ee'}, beginAtZero: true}
+      }
+    },
+    plugins: [{
+      id: 'pctTopLabelsTransp',
+      afterDatasetsDraw(chart){
+        const {ctx} = chart;
+        const meta = chart.getDatasetMeta(0);
+        ctx.save();
+        ctx.font = 'bold 11px sans-serif';
+        ctx.textAlign = 'center';
+        meta.data.forEach((bar, i) => {
+          const x = pctInfo[i];
+          if(!x) return;
+          ctx.fillStyle = x.pct > 5 ? '#b91c1c' : x.pct > 2 ? '#b45309' : '#047857';
+          ctx.fillText(pctLabels[i], bar.x, bar.y - 6);
+        });
+        ctx.restore();
+      }
+    }]
+  });
+}
 // Bar chart com labels de % desenhados no topo de cada barra (plugin custom)
 function tMkBarWithPct(id, labels, data, pctLabels, color, mesRef, mesPrev, ordersPrev){
   if(ticketsCharts[id]) ticketsCharts[id].destroy();
@@ -3094,17 +3152,44 @@ function ticketsRender(){
   const l = tCount(rows, 'lj').slice(0, 10);
   tMkDonut('chLoja', l.map(x=>x[0]), l.map(x=>x[1]));
   const t = tCount(rows, 'tr').slice(0, 12);
-  // REGRA NOVA: % por transportadora = tickets do mês ÷ pedidos da transportadora no MESMO mês
-  // Usa normalização de nomes pra casar "Mercado Envios" (tickets) com "Mercado Envios Places" (pedidos)
-  const mesRefPct = mes && mes !== '__all' ? mes : todayKey().slice(0, 7);
-  const ordersRaw = (state.ordersByCarrier || {})[mesRefPct] || {};
-  const ordersNorm = aggregateOrdersNormalized(ordersRaw);
-  const pctLabels = t.map(([transp, ticketsCount]) => {
-    const ordersN = ordersNorm[normalizeCarrier(transp)];
-    if(!ordersN || ordersN <= 0) return '';
-    return ((ticketsCount / ordersN) * 100).toFixed(2) + '%';
+  // REGRA (09/12/2026): % por transportadora pelo MÊS DO PEDIDO (coorte) —
+  // tickets ligados a pedidos de um mês ÷ pedidos da transportadora no mesmo mês.
+  // Fonte: envios-transp.json (scripts/envios_transp_update.py, madrugada). Envios e a
+  // ligação ticket→pedido ficam gravados mesmo depois que o KONDADO apaga os pedidos.
+  loadEnviosTransp();
+  const ET = ENVIOS_TRANSP || {enviosMes:{}, tickets:{}};
+  const mesesEnv = Object.keys(ET.enviosMes || {}).sort();
+  const mesesRef = (mes && mes !== '__all') ? [mes] : mesesEnv;
+  const coorte = {};
+  data.filter(r => (lj==='__all' || r.lj===lj) && (tr==='__all' || r.tr===tr)).forEach(r => {
+    const info = (ET.tickets || {})[r.n];
+    if(!info || !r.tr || !mesesRef.includes(info[0])) return;
+    const k = normalizeCarrier(r.tr);
+    coorte[k] = (coorte[k] || 0) + 1;
   });
-  tMkBarWithPct('chTransp', t.map(x=>x[0]), t.map(x=>x[1]), pctLabels, ticketsColors.purple, mesRefPct, mesRefPct, ordersNorm);
+  const enviosN = {};
+  mesesRef.forEach(m => Object.entries((ET.enviosMes || {})[m] || {}).forEach(([c, v]) => {
+    const k = normalizeCarrier(c); enviosN[k] = (enviosN[k] || 0) + v;
+  }));
+  // mês ainda "amadurecendo": tickets dos pedidos continuam chegando até ~30 dias após o fim do mês
+  const hojeD = new Date();
+  const imaturo = m => { const [y, mm] = m.split('-').map(Number); return hojeD < new Date(y, mm, 30); };
+  const temImaturo = mesesRef.some(m => imaturo(m) && (ET.enviosMes || {})[m]);
+  const pctInfo = t.map(([transp]) => {
+    const k = normalizeCarrier(transp);
+    const n = coorte[k] || 0, d = enviosN[k] || 0;
+    return d > 0 ? {n, d, pct: n / d * 100} : null;
+  });
+  const pctLabels = pctInfo.map(x => x ? x.pct.toFixed(2).replace('.', ',') + '%' + (temImaturo ? '*' : '') : '');
+  const sub = document.getElementById('chTranspSub');
+  if(sub){
+    const per = mesesRef.length === 1 ? tMLabel(mesesRef[0]) : (mesesRef.length ? `${tMLabel(mesesRef[0])} a ${tMLabel(mesesRef[mesesRef.length-1])}` : '—');
+    sub.textContent = `Barras = tickets abertos no filtro · % no topo = tickets ligados aos pedidos de ${per} ÷ pedidos da transportadora em ${per} (mês do pedido)`
+      + (temImaturo ? ' · * mês ainda recebendo tickets (o % tende a subir)' : '')
+      + (enviosTranspStatus === 'erro' ? ' · ⚠️ não foi possível carregar envios-transp.json' : '')
+      + (mesesRef.length === 1 && !(ET.enviosMes || {})[mesesRef[0]] && enviosTranspStatus === 'ok' ? ' · sem pedidos gravados para esse mês' : '');
+  }
+  tMkBarTransp('chTransp', t.map(x=>x[0]), t.map(x=>x[1]), pctLabels, pctInfo, ticketsColors.purple, mesesRef);
   // Tabela top SKUs
   const tb = document.getElementById('ticketsTbody');
   if(tb){
