@@ -6767,6 +6767,19 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918864",
+      "d": "10/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "RMA",
+      "sk": "TI1514",
+      "tr": "Mercado Envios",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Em andamento",
+      "vl": 0.0
+    },
+    {
       "n": "99918863",
       "d": "10/12/2026",
       "ym": "2026-12",
@@ -6895,19 +6908,6 @@
       "gr": "Solicitação de Devolução",
       "st": "Novo",
       "vl": 754.5
-    },
-    {
-      "n": "99918852",
-      "d": "10/12/2026",
-      "ym": "2026-12",
-      "lj": "Amazon",
-      "pb": "Arrependimento",
-      "sk": "TI1690",
-      "tr": "Alfa Transportes",
-      "pr": "—",
-      "gr": "Solicitação de Devolução",
-      "st": "Novo",
-      "vl": 1565.9
     },
     {
       "n": "99918851",
@@ -8673,7 +8673,7 @@
       "sk": "TI1721",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Entrada Sanbox",
+      "gr": "Financeiro (Cancelamento indevido)",
       "st": "Novo",
       "vl": 0.0
     },
@@ -13184,7 +13184,7 @@
       "sk": "TI1690",
       "tr": "Rio Express",
       "pr": "—",
-      "gr": "Entrada Sanbox",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 1696.51
     },
@@ -20573,7 +20573,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-10T16:08:42.491823-03:00",
+  "ticketsRawUpdatedAt": "2026-12-10T17:09:38.577418-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -32055,7 +32055,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-6193902-4825059",
@@ -32395,7 +32395,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "2000015984855067",
@@ -33282,7 +33282,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-10T16:37:25.457433-03:00",
+  "descontosUpdatedAt": "2026-12-10T17:09:38.577418-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -33815,7 +33815,7 @@
       },
       "mercadolivre": {
         "count": 47,
-        "countAceito": 34,
+        "countAceito": 35,
         "descontoTotal": 5199.91,
         "custoTotal": 56568.74,
         "valorPedidoTotal": 84680.58,
@@ -33826,7 +33826,7 @@
       },
       "shopee": {
         "count": 2,
-        "countAceito": 1,
+        "countAceito": 2,
         "descontoTotal": 610.0,
         "custoTotal": 1103.42,
         "valorPedidoTotal": 2009.25,
