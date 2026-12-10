@@ -6767,6 +6767,71 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918869",
+      "d": "10/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "Arrependimento",
+      "sk": "TI1710",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1363.0
+    },
+    {
+      "n": "99918868",
+      "d": "10/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Cancelamento por Arrependimento Após o Envio",
+      "sk": "TI1667",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1157.45
+    },
+    {
+      "n": "99918867",
+      "d": "10/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Cancelamento por Arrependimento Após o Envio",
+      "sk": "TI1571",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 985.68
+    },
+    {
+      "n": "99918866",
+      "d": "10/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Cancelamento por Arrependimento Após o Envio",
+      "sk": "TI1667",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 871.71
+    },
+    {
+      "n": "99918865",
+      "d": "10/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "RMA",
+      "sk": "TI1562",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1463.0
+    },
+    {
       "n": "99918864",
       "d": "10/12/2026",
       "ym": "2026-12",
@@ -7152,9 +7217,9 @@
       "sk": "TI1514",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Entrada Sanbox",
+      "gr": "Financeiro (Cancelamento indevido)",
       "st": "Novo",
-      "vl": 0.0
+      "vl": 1702.05
     },
     {
       "n": "99918832",
@@ -7219,7 +7284,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918827",
@@ -7258,7 +7323,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1869.9
+      "vl": 1869.09
     },
     {
       "n": "99918824",
@@ -8428,7 +8493,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1773.09
+      "vl": 1773.9
     },
     {
       "n": "99918726",
@@ -8467,7 +8532,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Pendente",
-      "vl": 1895.07
+      "vl": 1895.7
     },
     {
       "n": "99918723",
@@ -9078,7 +9143,7 @@
       "pr": "—",
       "gr": "Envio de Produto",
       "st": "Novo",
-      "vl": 1149.9
+      "vl": 1149.09
     },
     {
       "n": "99918667",
@@ -9258,7 +9323,7 @@
       "sk": "TI1348-2",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Entrada Sanbox",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 134.11
     },
@@ -10090,7 +10155,7 @@
       "sk": "SS002",
       "tr": "Correios",
       "pr": "—",
-      "gr": "Financeiro (Estorno)",
+      "gr": "Envio de Produto",
       "st": "Novo",
       "vl": 827.54
     },
@@ -10677,7 +10742,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1028.8
+      "vl": 1028.08
     },
     {
       "n": "99918488",
@@ -11016,32 +11081,6 @@
       "gr": "Monitoramento Devolução",
       "st": "Em andamento",
       "vl": 530.1
-    },
-    {
-      "n": "99918404",
-      "d": "09/11/2026",
-      "ym": "2026-11",
-      "lj": "Amazon",
-      "pb": "Dúvida",
-      "sk": "TI1667",
-      "tr": "Brasil Web",
-      "pr": "—",
-      "gr": "Financeiro (Cancelamento indevido)",
-      "st": "Novo",
-      "vl": 787.53
-    },
-    {
-      "n": "99918403",
-      "d": "09/11/2026",
-      "ym": "2026-11",
-      "lj": "Amazon",
-      "pb": "Dúvida",
-      "sk": "TI1667",
-      "tr": "Brasil Web",
-      "pr": "—",
-      "gr": "Financeiro (Cancelamento indevido)",
-      "st": "Novo",
-      "vl": 787.53
     },
     {
       "n": "99918400",
@@ -13563,7 +13602,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1424.9
+      "vl": 1424.09
     },
     {
       "n": "99917015",
@@ -13927,7 +13966,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1012.09
+      "vl": 1012.9
     },
     {
       "n": "99916437",
@@ -15786,7 +15825,7 @@
       "pr": "—",
       "gr": "Financeiro Standby",
       "st": "Novo",
-      "vl": 1525.9
+      "vl": 1525.09
     },
     {
       "n": "99913169",
@@ -20573,7 +20612,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-10T17:09:38.577418-03:00",
+  "ticketsRawUpdatedAt": "2026-12-10T18:07:46.204806-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
