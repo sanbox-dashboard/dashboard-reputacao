@@ -6767,10 +6767,10 @@
     "2026-12-11": {
       "mercadolivre": {
         "metrics": {},
-        "ts": "2026-12-11T09:58:12.309728-03:00",
+        "ts": "2026-12-11T10:08:24.532971-03:00",
         "tickets": 0,
         "sacForaPrazo": 0,
-        "casosCriticos": 15,
+        "casosCriticos": 16,
         "solicitacaoDevolucaoAmarelo": 0,
         "solicitacaoDevolucaoVermelho": 0,
         "solicitacaoDevolucao": 0
@@ -6818,6 +6818,58 @@
     }
   },
   "ticketsRaw": [
+    {
+      "n": "99918873",
+      "d": "11/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "",
+      "sk": "TI1758",
+      "tr": "Correios",
+      "pr": "—",
+      "gr": "Envio de Produto",
+      "st": "Novo",
+      "vl": 0.0
+    },
+    {
+      "n": "99918872",
+      "d": "11/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Não entregue pela Transportadora",
+      "sk": "TI1695",
+      "tr": "Total Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1302.08
+    },
+    {
+      "n": "99918871",
+      "d": "11/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "",
+      "sk": "TI1525",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Envio de Produto",
+      "st": "Novo",
+      "vl": 932.24
+    },
+    {
+      "n": "99918870",
+      "d": "11/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "",
+      "sk": "",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Acareação",
+      "st": "Novo",
+      "vl": 0.0
+    },
     {
       "n": "99918869",
       "d": "10/12/2026",
@@ -6893,7 +6945,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Em andamento",
+      "st": "Novo",
       "vl": 0.0
     },
     {
@@ -7375,7 +7427,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1869.09
+      "vl": 1869.9
     },
     {
       "n": "99918824",
@@ -8090,7 +8142,7 @@
       "pr": "—",
       "gr": "Envio de Produto",
       "st": "Pendente",
-      "vl": 1501.08
+      "vl": 1501.8
     },
     {
       "n": "99918765",
@@ -8389,7 +8441,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1019.9
+      "vl": 1019.09
     },
     {
       "n": "99918738",
@@ -8584,7 +8636,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Pendente",
-      "vl": 1895.7
+      "vl": 1895.07
     },
     {
       "n": "99918723",
@@ -9143,7 +9195,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1285.9
+      "vl": 1285.09
     },
     {
       "n": "99918672",
@@ -9195,7 +9247,7 @@
       "pr": "—",
       "gr": "Envio de Produto",
       "st": "Novo",
-      "vl": 1149.09
+      "vl": 1149.9
     },
     {
       "n": "99918667",
@@ -9208,7 +9260,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1269.9
+      "vl": 1269.09
     },
     {
       "n": "99918664",
@@ -9754,7 +9806,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Em andamento",
-      "vl": 1782.05
+      "vl": 1782.5
     },
     {
       "n": "99918613",
@@ -10794,7 +10846,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1028.08
+      "vl": 1028.8
     },
     {
       "n": "99918488",
@@ -11235,7 +11287,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "st": "Pendente",
       "vl": 919.9
     },
     {
@@ -11325,8 +11377,8 @@
       "sk": "TI1602",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "gr": "Casos Críticos",
+      "st": "Novo",
       "vl": 1372.9
     },
     {
@@ -11885,7 +11937,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "st": "Pendente",
       "vl": 1039.9
     },
     {
@@ -11898,7 +11950,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "st": "Pendente",
       "vl": 965.9
     },
     {
@@ -12444,7 +12496,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "st": "Pendente",
       "vl": 329.9
     },
     {
@@ -12899,7 +12951,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "st": "Pendente",
       "vl": 1082.9
     },
     {
@@ -13654,7 +13706,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1424.09
+      "vl": 1424.9
     },
     {
       "n": "99917015",
@@ -14083,7 +14135,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1549.9
+      "vl": 1549.09
     },
     {
       "n": "99916336",
@@ -14135,7 +14187,7 @@
       "pr": "—",
       "gr": "Prejuízos / Perdas",
       "st": "Novo",
-      "vl": 1399.02
+      "vl": 1399.2
     },
     {
       "n": "99916241",
@@ -15487,7 +15539,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Pendente",
-      "vl": 1000.09
+      "vl": 1000.9
     },
     {
       "n": "99914206",
@@ -15877,7 +15929,7 @@
       "pr": "—",
       "gr": "Financeiro Standby",
       "st": "Novo",
-      "vl": 1525.09
+      "vl": 1525.9
     },
     {
       "n": "99913169",
@@ -15916,7 +15968,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Em andamento",
-      "vl": 1661.08
+      "vl": 1661.8
     },
     {
       "n": "99913106",
@@ -16488,7 +16540,7 @@
       "pr": "—",
       "gr": "Em análise",
       "st": "Novo",
-      "vl": 1572.6
+      "vl": 1572.06
     },
     {
       "n": "99911694",
@@ -20664,7 +20716,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-11T09:58:12.309728-03:00",
+  "ticketsRawUpdatedAt": "2026-12-11T10:08:24.532971-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
