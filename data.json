@@ -6819,6 +6819,19 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918882",
+      "d": "11/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1562",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1808.18
+    },
+    {
       "n": "99918881",
       "d": "11/12/2026",
       "ym": "2026-12",
@@ -7427,7 +7440,7 @@
       "pr": "—",
       "gr": "Financeiro (Cancelamento indevido)",
       "st": "Novo",
-      "vl": 1702.05
+      "vl": 1702.5
     },
     {
       "n": "99918832",
@@ -7492,7 +7505,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918827",
@@ -8688,7 +8701,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1773.09
+      "vl": 1773.9
     },
     {
       "n": "99918726",
@@ -8727,7 +8740,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Pendente",
-      "vl": 1895.07
+      "vl": 1895.7
     },
     {
       "n": "99918723",
@@ -10937,7 +10950,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1028.8
+      "vl": 1028.08
     },
     {
       "n": "99918488",
@@ -11351,8 +11364,8 @@
       "sk": "TI1332",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Pendente",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 1466.23
     },
     {
@@ -11403,8 +11416,8 @@
       "sk": "TI1563",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Em andamento",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 573.7
     },
     {
@@ -11767,8 +11780,8 @@
       "sk": "TI1565",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Pendente",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 573.87
     },
     {
@@ -11988,8 +12001,8 @@
       "sk": "TI838",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Pendente",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 718.38
     },
     {
@@ -12469,7 +12482,7 @@
       "sk": "TI1739",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Débitos Transportadoras",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 949.73
     },
@@ -13485,7 +13498,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1032.04
+      "vl": 1032.4
     },
     {
       "n": "99917358",
@@ -13784,7 +13797,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1691.06
+      "vl": 1691.6
     },
     {
       "n": "99917016",
@@ -14265,7 +14278,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1695.9
+      "vl": 1695.09
     },
     {
       "n": "99916268",
@@ -15630,7 +15643,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Pendente",
-      "vl": 1000.09
+      "vl": 1000.9
     },
     {
       "n": "99914206",
@@ -16631,7 +16644,7 @@
       "pr": "—",
       "gr": "Em análise",
       "st": "Novo",
-      "vl": 1572.6
+      "vl": 1572.06
     },
     {
       "n": "99911694",
@@ -20807,7 +20820,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-11T13:38:36.626816-03:00",
+  "ticketsRawUpdatedAt": "2026-12-11T14:09:37.799016-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
