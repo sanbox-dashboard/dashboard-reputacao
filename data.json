@@ -6944,7 +6944,7 @@
       "sk": "TI1568",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Entrada Sanbox",
+      "gr": "Chamados Marketplaces",
       "st": "Novo",
       "vl": 0.0
     },
@@ -7685,7 +7685,7 @@
       "sk": "TI1571",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 774.0
     },
@@ -7698,7 +7698,7 @@
       "sk": "TI1565",
       "tr": "Correios",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 504.04
     },
@@ -7815,7 +7815,7 @@
       "sk": "TI1667",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 803.59
     },
@@ -7958,7 +7958,7 @@
       "sk": "TI1642",
       "tr": "Correios",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 680.67
     },
@@ -9102,7 +9102,7 @@
       "sk": "TI1602",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1149.9
     },
@@ -9427,7 +9427,7 @@
       "sk": "TI1581",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1079.88
     },
@@ -9466,7 +9466,7 @@
       "sk": "TI1666",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 845.48
     },
@@ -9674,7 +9674,7 @@
       "sk": "SS002",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Entrada Sanbox",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 1269.9
     },
@@ -20950,7 +20950,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-14T13:38:34.894248-03:00",
+  "ticketsRawUpdatedAt": "2026-12-14T14:08:22.523433-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
