@@ -6975,6 +6975,19 @@
   },
   "ticketsRaw": [
     {
+      "n": "99918941",
+      "d": "15/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "RMA",
+      "sk": "TI1638",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1266.0
+    },
+    {
       "n": "99918940",
       "d": "15/12/2026",
       "ym": "2026-12",
@@ -7557,7 +7570,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1892.9
+      "vl": 1892.09
     },
     {
       "n": "99918895",
@@ -7596,7 +7609,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1139.03
+      "vl": 1139.3
     },
     {
       "n": "99918892",
@@ -7817,7 +7830,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1069.09
+      "vl": 1069.9
     },
     {
       "n": "99918875",
@@ -8441,7 +8454,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1869.09
+      "vl": 1869.9
     },
     {
       "n": "99918824",
@@ -8857,7 +8870,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1694.09
+      "vl": 1694.9
     },
     {
       "n": "99918787",
@@ -8987,7 +9000,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1285.9
+      "vl": 1285.09
     },
     {
       "n": "99918775",
@@ -9000,7 +9013,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1871.03
+      "vl": 1871.3
     },
     {
       "n": "99918774",
@@ -9091,7 +9104,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Novo",
-      "vl": 1501.8
+      "vl": 1501.08
     },
     {
       "n": "99918765",
@@ -9273,7 +9286,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1399.09
+      "vl": 1399.9
     },
     {
       "n": "99918744",
@@ -10417,7 +10430,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Em andamento",
-      "vl": 1782.5
+      "vl": 1782.05
     },
     {
       "n": "99918613",
@@ -10599,7 +10612,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1565.09
+      "vl": 1565.9
     },
     {
       "n": "99918593",
@@ -11275,7 +11288,7 @@
       "pr": "—",
       "gr": "Chamados Marketplaces",
       "st": "Em andamento",
-      "vl": 1739.09
+      "vl": 1739.9
     },
     {
       "n": "99918501",
@@ -13706,7 +13719,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1032.04
+      "vl": 1032.4
     },
     {
       "n": "99917358",
@@ -14005,7 +14018,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1691.06
+      "vl": 1691.6
     },
     {
       "n": "99917016",
@@ -14161,7 +14174,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1012.09
+      "vl": 1012.9
     },
     {
       "n": "99916775",
@@ -14447,7 +14460,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1549.09
+      "vl": 1549.9
     },
     {
       "n": "99916336",
@@ -14499,7 +14512,7 @@
       "pr": "—",
       "gr": "Prejuízos / Perdas",
       "st": "Novo",
-      "vl": 1399.2
+      "vl": 1399.02
     },
     {
       "n": "99916241",
@@ -16280,7 +16293,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Em andamento",
-      "vl": 1661.8
+      "vl": 1661.08
     },
     {
       "n": "99913106",
@@ -18821,7 +18834,7 @@
       "n": "99906204",
       "d": "26/02/2024",
       "ym": "2024-02",
-      "lj": "Mercado Livre",
+      "lj": null,
       "pb": "Comprou Errado",
       "sk": "TI494",
       "tr": "Correios",
@@ -18847,7 +18860,7 @@
       "n": "99905439",
       "d": "28/11/2023",
       "ym": "2023-11",
-      "lj": "Amazon",
+      "lj": null,
       "pb": "Atraso de Entrega",
       "sk": "TI693  1 unidade",
       "tr": "Correios",
@@ -18899,7 +18912,7 @@
       "n": "99904548",
       "d": "28/08/2023",
       "ym": "2023-08",
-      "lj": "Kabum",
+      "lj": null,
       "pb": null,
       "sk": "TI824  1 unidade",
       "tr": null,
@@ -18912,7 +18925,7 @@
       "n": "99903899",
       "d": "20/06/2023",
       "ym": "2023-06",
-      "lj": "Via Varejo",
+      "lj": null,
       "pb": "Duvida",
       "sk": "TI695",
       "tr": null,
@@ -18938,7 +18951,7 @@
       "n": "99903667",
       "d": "22/05/2023",
       "ym": "2023-05",
-      "lj": "Amazon",
+      "lj": null,
       "pb": "Atraso de Entrega",
       "sk": "TI824",
       "tr": null,
@@ -18951,7 +18964,7 @@
       "n": "99903575",
       "d": "09/05/2023",
       "ym": "2023-05",
-      "lj": "Amazon",
+      "lj": null,
       "pb": "Atraso de Entrega",
       "sk": "TI8661 Unidade",
       "tr": null,
@@ -18964,7 +18977,7 @@
       "n": "99903566",
       "d": "09/05/2023",
       "ym": "2023-05",
-      "lj": "Amazon",
+      "lj": null,
       "pb": "Atraso de Entrega",
       "sk": "TI430",
       "tr": null,
@@ -18990,7 +19003,7 @@
       "n": "99902536",
       "d": "19/01/2023",
       "ym": "2023-01",
-      "lj": "Magalu",
+      "lj": null,
       "pb": "RMA",
       "sk": "TI516",
       "tr": "Magalog",
@@ -19016,7 +19029,7 @@
       "n": "99901910",
       "d": "18/11/2022",
       "ym": "2022-11",
-      "lj": "Via Varejo",
+      "lj": null,
       "pb": "RMA",
       "sk": "TI825",
       "tr": "Total Express",
@@ -19055,7 +19068,7 @@
       "n": "99901578",
       "d": "29/09/2022",
       "ym": "2022-09",
-      "lj": "Amazon",
+      "lj": null,
       "pb": "Atraso de Entrega",
       "sk": "T6821 unidade",
       "tr": "Total Express",
@@ -19133,7 +19146,7 @@
       "n": "99900767",
       "d": "21/06/2022",
       "ym": "2022-06",
-      "lj": "Magalu",
+      "lj": null,
       "pb": "RMA",
       "sk": "",
       "tr": "Correios",
@@ -21028,7 +21041,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-15T17:38:31.860132-03:00",
+  "ticketsRawUpdatedAt": "2026-12-15T18:08:42.444796-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -34057,7 +34070,7 @@
       "frete": 0.0,
       "total": 0.0,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "701-7384141-3411404",
@@ -34315,7 +34328,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-15T17:38:31.860132-03:00",
+  "descontosUpdatedAt": "2026-12-15T18:08:42.444796-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -34837,7 +34850,7 @@
     "2026-11": {
       "amazon": {
         "count": 84,
-        "countAceito": 31,
+        "countAceito": 32,
         "descontoTotal": 15927.76,
         "custoTotal": 100139.76,
         "valorPedidoTotal": 126825.49,
