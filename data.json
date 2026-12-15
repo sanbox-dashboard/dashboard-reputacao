@@ -32419,7 +32419,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-6193902-4825059",
@@ -32759,7 +32759,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "2000015984855067",
@@ -34171,9 +34171,26 @@
       "total": 252.51,
       "valor_real_fechado": 0.0,
       "aceito": false
+    },
+    {
+      "pedido": "2000016349369291",
+      "data": "29/11/2026",
+      "ym": "2026-11",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1571",
+      "valor_pedido": 1076.22,
+      "custo": 625.44,
+      "problema": "Avaria",
+      "pct_desc": 30,
+      "desc_sug": 187.63,
+      "frete": 266.32,
+      "total": 453.95,
+      "valor_real_fechado": 0.0,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-15T13:08:36.814766-03:00",
+  "descontosUpdatedAt": "2026-12-15T13:38:37.680771-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -34705,19 +34722,19 @@
         "pctDescontoSobreVendaCanal": 0.1784
       },
       "mercadolivre": {
-        "count": 53,
-        "countAceito": 37,
+        "count": 54,
+        "countAceito": 38,
         "descontoTotal": 6289.91,
-        "custoTotal": 61372.44,
-        "valorPedidoTotal": 92207.45,
-        "pctDescontoSobreCusto": 10.25,
-        "pctDescontoSobreVenda": 6.82,
+        "custoTotal": 61997.88,
+        "valorPedidoTotal": 93283.67,
+        "pctDescontoSobreCusto": 10.15,
+        "pctDescontoSobreVenda": 6.74,
         "vendaTotalCanal": 4179971.52,
         "pctDescontoSobreVendaCanal": 0.1505
       },
       "shopee": {
         "count": 2,
-        "countAceito": 1,
+        "countAceito": 2,
         "descontoTotal": 610.0,
         "custoTotal": 1103.42,
         "valorPedidoTotal": 2009.25,
