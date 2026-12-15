@@ -18821,7 +18821,7 @@
       "n": "99906204",
       "d": "26/02/2024",
       "ym": "2024-02",
-      "lj": null,
+      "lj": "Mercado Livre",
       "pb": "Comprou Errado",
       "sk": "TI494",
       "tr": "Correios",
@@ -18847,7 +18847,7 @@
       "n": "99905439",
       "d": "28/11/2023",
       "ym": "2023-11",
-      "lj": null,
+      "lj": "Amazon",
       "pb": "Atraso de Entrega",
       "sk": "TI693  1 unidade",
       "tr": "Correios",
@@ -18899,7 +18899,7 @@
       "n": "99904548",
       "d": "28/08/2023",
       "ym": "2023-08",
-      "lj": null,
+      "lj": "Kabum",
       "pb": null,
       "sk": "TI824  1 unidade",
       "tr": null,
@@ -18912,7 +18912,7 @@
       "n": "99903899",
       "d": "20/06/2023",
       "ym": "2023-06",
-      "lj": null,
+      "lj": "Via Varejo",
       "pb": "Duvida",
       "sk": "TI695",
       "tr": null,
@@ -18938,7 +18938,7 @@
       "n": "99903667",
       "d": "22/05/2023",
       "ym": "2023-05",
-      "lj": null,
+      "lj": "Amazon",
       "pb": "Atraso de Entrega",
       "sk": "TI824",
       "tr": null,
@@ -18951,7 +18951,7 @@
       "n": "99903575",
       "d": "09/05/2023",
       "ym": "2023-05",
-      "lj": null,
+      "lj": "Amazon",
       "pb": "Atraso de Entrega",
       "sk": "TI8661 Unidade",
       "tr": null,
@@ -18964,7 +18964,7 @@
       "n": "99903566",
       "d": "09/05/2023",
       "ym": "2023-05",
-      "lj": null,
+      "lj": "Amazon",
       "pb": "Atraso de Entrega",
       "sk": "TI430",
       "tr": null,
@@ -18990,7 +18990,7 @@
       "n": "99902536",
       "d": "19/01/2023",
       "ym": "2023-01",
-      "lj": null,
+      "lj": "Magalu",
       "pb": "RMA",
       "sk": "TI516",
       "tr": "Magalog",
@@ -19016,7 +19016,7 @@
       "n": "99901910",
       "d": "18/11/2022",
       "ym": "2022-11",
-      "lj": null,
+      "lj": "Via Varejo",
       "pb": "RMA",
       "sk": "TI825",
       "tr": "Total Express",
@@ -19055,7 +19055,7 @@
       "n": "99901578",
       "d": "29/09/2022",
       "ym": "2022-09",
-      "lj": null,
+      "lj": "Amazon",
       "pb": "Atraso de Entrega",
       "sk": "T6821 unidade",
       "tr": "Total Express",
@@ -19133,7 +19133,7 @@
       "n": "99900767",
       "d": "21/06/2022",
       "ym": "2022-06",
-      "lj": null,
+      "lj": "Magalu",
       "pb": "RMA",
       "sk": "",
       "tr": "Correios",
@@ -21028,7 +21028,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-15T17:24:36.888149-03:00",
+  "ticketsRawUpdatedAt": "2026-12-15T17:38:31.860132-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -32510,7 +32510,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-6193902-4825059",
@@ -32850,7 +32850,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "2000015984855067",
@@ -34315,7 +34315,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-15T15:08:27.771217-03:00",
+  "descontosUpdatedAt": "2026-12-15T17:38:31.860132-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -34848,7 +34848,7 @@
       },
       "mercadolivre": {
         "count": 54,
-        "countAceito": 37,
+        "countAceito": 38,
         "descontoTotal": 6289.91,
         "custoTotal": 61997.88,
         "valorPedidoTotal": 93283.67,
@@ -34859,7 +34859,7 @@
       },
       "shopee": {
         "count": 2,
-        "countAceito": 1,
+        "countAceito": 2,
         "descontoTotal": 610.0,
         "custoTotal": 1103.42,
         "valorPedidoTotal": 2009.25,
