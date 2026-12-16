@@ -11832,7 +11832,7 @@
       "sk": "TI1565",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 532.13
     },
@@ -12573,8 +12573,8 @@
       "sk": "TI1798",
       "tr": "Recolí",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Pendente",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 0.0
     },
     {
@@ -12898,8 +12898,8 @@
       "sk": "SS001OUT",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Pendente",
+      "gr": "Financeiro (Estorno)",
+      "st": "Novo",
       "vl": 693.8
     },
     {
@@ -13457,7 +13457,7 @@
       "sk": "TI1078",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Débitos Transportadoras",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 895.51
     },
@@ -21249,7 +21249,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-16T13:38:15.301771-03:00",
+  "ticketsRawUpdatedAt": "2026-12-16T14:09:08.297329-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
