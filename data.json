@@ -33393,7 +33393,7 @@
       "frete": 0.0,
       "total": 409.75,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-4788556-7620210",
@@ -34584,9 +34584,26 @@
       "total": 389.97,
       "valor_real_fechado": 250.0,
       "aceito": false
+    },
+    {
+      "pedido": "261118JXSTF5RR",
+      "data": "17/11/2026",
+      "ym": "2026-11",
+      "canal": "shopee",
+      "canal_raw": "Shopee",
+      "sku": "TI1667",
+      "valor_pedido": 1001.47,
+      "custo": 613.76,
+      "problema": "Avaria",
+      "pct_desc": 30,
+      "desc_sug": 184.13,
+      "frete": 273.48,
+      "total": 457.61,
+      "valor_real_fechado": 350.0,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-16T12:08:52.767646-03:00",
+  "descontosUpdatedAt": "2026-12-16T12:39:11.720338-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -35119,7 +35136,7 @@
       },
       "mercadolivre": {
         "count": 57,
-        "countAceito": 37,
+        "countAceito": 38,
         "descontoTotal": 6289.91,
         "custoTotal": 64127.96,
         "valorPedidoTotal": 96880.66,
@@ -35129,15 +35146,15 @@
         "pctDescontoSobreVendaCanal": 0.1505
       },
       "shopee": {
-        "count": 2,
+        "count": 3,
         "countAceito": 1,
-        "descontoTotal": 610.0,
-        "custoTotal": 1103.42,
-        "valorPedidoTotal": 2009.25,
-        "pctDescontoSobreCusto": 55.28,
-        "pctDescontoSobreVenda": 30.36,
+        "descontoTotal": 960.0,
+        "custoTotal": 1717.18,
+        "valorPedidoTotal": 3010.72,
+        "pctDescontoSobreCusto": 55.91,
+        "pctDescontoSobreVenda": 31.89,
         "vendaTotalCanal": 721020.28,
-        "pctDescontoSobreVendaCanal": 0.0846
+        "pctDescontoSobreVendaCanal": 0.1331
       },
       "magalu": {
         "count": 3,
