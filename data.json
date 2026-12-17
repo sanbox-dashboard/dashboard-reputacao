@@ -34938,7 +34938,7 @@
       "frete": 273.48,
       "total": 457.61,
       "valor_real_fechado": 350.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "2000019676585716",
@@ -35039,7 +35039,7 @@
       "desc_sug": 1017.02,
       "frete": 0.0,
       "total": 1017.02,
-      "valor_real_fechado": 0.0,
+      "valor_real_fechado": 400.0,
       "aceito": false
     },
     {
@@ -35058,9 +35058,43 @@
       "total": 427.69,
       "valor_real_fechado": 200.0,
       "aceito": true
+    },
+    {
+      "pedido": "261127E6P7F684",
+      "data": "27/11/2026",
+      "ym": "2026-11",
+      "canal": "shopee",
+      "canal_raw": "Shopee",
+      "sku": "TI1562",
+      "valor_pedido": 2016.4,
+      "custo": 1143.84,
+      "problema": "Avaria",
+      "pct_desc": 30.0,
+      "desc_sug": 343.15,
+      "frete": 523.01,
+      "total": 866.16,
+      "valor_real_fechado": 500.0,
+      "aceito": false
+    },
+    {
+      "pedido": "701-4970109-2564262",
+      "data": "10/12/2026",
+      "ym": "2026-12",
+      "canal": "amazon",
+      "canal_raw": "Amazon",
+      "sku": "TI1667",
+      "valor_pedido": 759.9,
+      "custo": 613.76,
+      "problema": "Avaria",
+      "pct_desc": 30.0,
+      "desc_sug": 184.13,
+      "frete": 0.0,
+      "total": 184.13,
+      "valor_real_fechado": 0.0,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-17T11:38:53.937014-03:00",
+  "descontosUpdatedAt": "2026-12-17T12:38:56.130205-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -35583,13 +35617,13 @@
       "amazon": {
         "count": 86,
         "countAceito": 34,
-        "descontoTotal": 16177.76,
+        "descontoTotal": 16577.76,
         "custoTotal": 104829.72,
         "valorPedidoTotal": 132689.22,
-        "pctDescontoSobreCusto": 15.43,
-        "pctDescontoSobreVenda": 12.19,
+        "pctDescontoSobreCusto": 15.81,
+        "pctDescontoSobreVenda": 12.49,
         "vendaTotalCanal": 8930593.19,
-        "pctDescontoSobreVendaCanal": 0.1811
+        "pctDescontoSobreVendaCanal": 0.1856
       },
       "mercadolivre": {
         "count": 61,
@@ -35603,15 +35637,15 @@
         "pctDescontoSobreVendaCanal": 0.1629
       },
       "shopee": {
-        "count": 3,
-        "countAceito": 1,
-        "descontoTotal": 960.0,
-        "custoTotal": 1717.18,
-        "valorPedidoTotal": 3010.72,
-        "pctDescontoSobreCusto": 55.91,
-        "pctDescontoSobreVenda": 31.89,
+        "count": 4,
+        "countAceito": 2,
+        "descontoTotal": 1460.0,
+        "custoTotal": 2861.02,
+        "valorPedidoTotal": 5027.12,
+        "pctDescontoSobreCusto": 51.03,
+        "pctDescontoSobreVenda": 29.04,
         "vendaTotalCanal": 721020.28,
-        "pctDescontoSobreVendaCanal": 0.1331
+        "pctDescontoSobreVendaCanal": 0.2025
       },
       "magalu": {
         "count": 3,
@@ -35647,6 +35681,17 @@
         "pctDescontoSobreVenda": 11.77,
         "vendaTotalCanal": 642862.16,
         "pctDescontoSobreVendaCanal": 0.0762
+      },
+      "amazon": {
+        "count": 1,
+        "countAceito": 0,
+        "descontoTotal": 0.0,
+        "custoTotal": 613.76,
+        "valorPedidoTotal": 759.9,
+        "pctDescontoSobreCusto": 0.0,
+        "pctDescontoSobreVenda": 0.0,
+        "vendaTotalCanal": 173827.97,
+        "pctDescontoSobreVendaCanal": 0.0
       }
     }
   },
