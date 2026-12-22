@@ -12365,8 +12365,8 @@
       "sk": "TI1708",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Chamados Marketplaces",
-      "st": "Em andamento",
+      "gr": "Casos Críticos",
+      "st": "Novo",
       "vl": 1749.09
     },
     {
@@ -22354,7 +22354,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-22T18:08:40.153773-03:00",
+  "ticketsRawUpdatedAt": "2026-12-22T19:07:30.412552-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
