@@ -7287,6 +7287,58 @@
   },
   "ticketsRaw": [
     {
+      "n": "99919154",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "Não Entregue Marketplace",
+      "sk": "TI1514",
+      "tr": "Mercado Envios",
+      "pr": "—",
+      "gr": "Monitoramento Devolução",
+      "st": "Novo",
+      "vl": 1849.9
+    },
+    {
+      "n": "99919153",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Arrependimento",
+      "sk": "TI1667",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 874.99
+    },
+    {
+      "n": "99919151",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "RMA",
+      "sk": "TI1688",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 5265.85
+    },
+    {
+      "n": "99919150",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1571",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1013.5
+    },
+    {
       "n": "99919149",
       "d": "23/12/2026",
       "ym": "2026-12",
@@ -7322,7 +7374,7 @@
       "tr": "Rio Express",
       "pr": "—",
       "gr": "Reivindicação de AaZ",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 754.5
     },
     {
@@ -7348,7 +7400,7 @@
       "tr": "Rio Express",
       "pr": "—",
       "gr": "Reivindicação de AaZ",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 1567.2
     },
     {
@@ -7373,9 +7425,9 @@
       "sk": "TI1568",
       "tr": "Mercado Envios",
       "pr": "—",
-      "gr": "Entrada Sanbox",
+      "gr": "Financeiro (Cancelamento indevido)",
       "st": "Novo",
-      "vl": 0.0
+      "vl": 937.69
     },
     {
       "n": "99919142",
@@ -7867,9 +7919,9 @@
       "sk": "TI1881",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919104",
@@ -8504,7 +8556,7 @@
       "sk": "TI1738",
       "tr": "Correios",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 430.88
     },
@@ -8896,7 +8948,7 @@
       "pr": "—",
       "gr": "Reivindicação de AaZ",
       "st": "Pendente",
-      "vl": 1565.9
+      "vl": 1565.09
     },
     {
       "n": "99919021",
@@ -8987,7 +9039,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1189.9
+      "vl": 1189.09
     },
     {
       "n": "99919013",
@@ -9039,7 +9091,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1285.09
+      "vl": 1285.9
     },
     {
       "n": "99919008",
@@ -9065,7 +9117,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.2
+      "vl": 1567.02
     },
     {
       "n": "99919006",
@@ -9076,7 +9128,7 @@
       "sk": "TI1526",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 780.8
     },
@@ -9154,7 +9206,7 @@
       "sk": "SS003",
       "tr": "Correios",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 619.95
     },
@@ -9323,7 +9375,7 @@
       "sk": "SS002",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1063.71
     },
@@ -9401,7 +9453,7 @@
       "sk": "TI1776-2",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1043.3
     },
@@ -9440,7 +9492,7 @@
       "sk": "TI1886",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 749.9
     },
@@ -9648,7 +9700,7 @@
       "sk": "TI1886",
       "tr": "Total Express",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 749.9
     },
@@ -9923,7 +9975,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1785.9
+      "vl": 1785.09
     },
     {
       "n": "99918924",
@@ -9988,7 +10040,7 @@
       "pr": "—",
       "gr": "Envio de Produto",
       "st": "Pendente",
-      "vl": 1118.09
+      "vl": 1118.9
     },
     {
       "n": "99918919",
@@ -10014,7 +10066,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.2
+      "vl": 1567.02
     },
     {
       "n": "99918917",
@@ -10078,7 +10130,7 @@
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 0.0
     },
     {
@@ -12673,11 +12725,11 @@
       "d": "25/11/2026",
       "ym": "2026-11",
       "lj": "Mercado Livre",
-      "pb": "",
+      "pb": "Item Faltante",
       "sk": "TI1090",
       "tr": "Correios",
       "pr": "—",
-      "gr": "Envio de Produto",
+      "gr": "Solicitação de Devolução",
       "st": "Pendente",
       "vl": 819.9
     },
@@ -13314,7 +13366,7 @@
       "sk": "TI1700",
       "tr": "Trilog",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Pendente",
       "vl": 684.21
     },
@@ -22575,7 +22627,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-23T15:37:58.038347-03:00",
+  "ticketsRawUpdatedAt": "2026-12-23T16:07:29.512632-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
