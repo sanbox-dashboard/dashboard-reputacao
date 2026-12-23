@@ -7265,10 +7265,10 @@
       },
       "casasbahia": {
         "metrics": {},
-        "ts": "2026-12-23T13:37:54.307867-03:00",
+        "ts": "2026-12-23T14:37:36.810214-03:00",
         "tickets": 0,
         "sacForaPrazo": 0,
-        "casosCriticos": 1,
+        "casosCriticos": 0,
         "solicitacaoDevolucaoAmarelo": 0,
         "solicitacaoDevolucaoVermelho": 0,
         "solicitacaoDevolucao": 0
