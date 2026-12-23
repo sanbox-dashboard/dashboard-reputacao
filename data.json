@@ -7287,6 +7287,71 @@
   },
   "ticketsRaw": [
     {
+      "n": "99919138",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1562",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1463.0
+    },
+    {
+      "n": "99919137",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "Arrependimento",
+      "sk": "TI1486",
+      "tr": "MMA",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 4868.31
+    },
+    {
+      "n": "99919136",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Casas Bahia/Via Varejo",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1667",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 950.14
+    },
+    {
+      "n": "99919135",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Casas Bahia/Via Varejo",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1571",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1083.86
+    },
+    {
+      "n": "99919134",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Magalu",
+      "pb": "Recusa por Avaria da Transportadora",
+      "sk": "TI1563",
+      "tr": "Total Express",
+      "pr": "—",
+      "gr": "Débitos Transportadoras",
+      "st": "Novo",
+      "vl": 630.29
+    },
+    {
       "n": "99919133",
       "d": "23/12/2026",
       "ym": "2026-12",
@@ -7453,7 +7518,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1013.05
+      "vl": 1013.5
     },
     {
       "n": "99919120",
@@ -7882,7 +7947,7 @@
       "pr": "—",
       "gr": "Reembolso Parcial (Financeiro)",
       "st": "Pendente",
-      "vl": 1281.4
+      "vl": 1281.04
     },
     {
       "n": "99919087",
@@ -8714,7 +8779,7 @@
       "pr": "—",
       "gr": "Reivindicação de AaZ",
       "st": "Novo",
-      "vl": 1285.9
+      "vl": 1285.09
     },
     {
       "n": "99919018",
@@ -8740,7 +8805,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919016",
@@ -8779,7 +8844,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1189.09
+      "vl": 1189.9
     },
     {
       "n": "99919013",
@@ -8896,7 +8961,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1567.2
+      "vl": 1567.02
     },
     {
       "n": "99919002",
@@ -9715,7 +9780,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1785.9
+      "vl": 1785.09
     },
     {
       "n": "99918924",
@@ -9974,7 +10039,7 @@
       "tr": "Correios",
       "pr": "—",
       "gr": "Envio de Produto",
-      "st": "Pendente",
+      "st": "Em andamento",
       "vl": 1599.0
     },
     {
@@ -10040,7 +10105,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1639.9
+      "vl": 1639.09
     },
     {
       "n": "99918896",
@@ -10131,7 +10196,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1149.9
+      "vl": 1.9
     },
     {
       "n": "99918889",
@@ -10208,7 +10273,7 @@
       "tr": "Correios",
       "pr": "—",
       "gr": "Envio de Produto",
-      "st": "Pendente",
+      "st": "Em andamento",
       "vl": 2205.15
     },
     {
@@ -10701,8 +10766,8 @@
       "sk": "TI1603",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
-      "st": "Pendente",
+      "gr": "Monitoramento Devolução",
+      "st": "Novo",
       "vl": 1555.4
     },
     {
@@ -10821,19 +10886,6 @@
       "gr": "Solicitação de Devolução",
       "st": "Novo",
       "vl": 719.97
-    },
-    {
-      "n": "99918829",
-      "d": "09/12/2026",
-      "ym": "2026-12",
-      "lj": "Amazon",
-      "pb": "",
-      "sk": "TI1486",
-      "tr": "MMA",
-      "pr": "—",
-      "gr": "Envio de Produto",
-      "st": "Pendente",
-      "vl": 4264.73
     },
     {
       "n": "99918828",
@@ -11613,7 +11665,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1399.09
+      "vl": 1399.9
     },
     {
       "n": "99918744",
@@ -11678,7 +11730,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1219.1
+      "vl": 1219.01
     },
     {
       "n": "99918734",
@@ -11928,19 +11980,6 @@
       "vl": 1599.0
     },
     {
-      "n": "99918701",
-      "d": "01/12/2026",
-      "ym": "2026-12",
-      "lj": "Amazon",
-      "pb": "",
-      "sk": "TI1562",
-      "tr": "Alfa Transportes",
-      "pr": "—",
-      "gr": "Envio de Produto",
-      "st": "Pendente",
-      "vl": 1463.0
-    },
-    {
       "n": "99918700",
       "d": "01/12/2026",
       "ym": "2026-12",
@@ -12147,19 +12186,6 @@
       "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1285.9
-    },
-    {
-      "n": "99918668",
-      "d": "30/11/2026",
-      "ym": "2026-11",
-      "lj": "Amazon",
-      "pb": "Danificado Transporte Próprio",
-      "sk": "TI1602",
-      "tr": "Brasil Web",
-      "pr": "—",
-      "gr": "Envio de Produto",
-      "st": "Pendente",
-      "vl": 1149.9
     },
     {
       "n": "99918662",
@@ -12445,7 +12471,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1555.4
+      "vl": 1555.04
     },
     {
       "n": "99918619",
@@ -12875,19 +12901,6 @@
       "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 727.74
-    },
-    {
-      "n": "99918531",
-      "d": "19/11/2026",
-      "ym": "2026-11",
-      "lj": "Shopee",
-      "pb": "",
-      "sk": "TI1562",
-      "tr": "Correios",
-      "pr": "—",
-      "gr": "Envio de Produto",
-      "st": "Pendente",
-      "vl": 1887.32
     },
     {
       "n": "99918526",
@@ -15942,7 +15955,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1695.9
+      "vl": 1695.09
     },
     {
       "n": "99916268",
@@ -22484,7 +22497,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-23T11:07:15.632886-03:00",
+  "ticketsRawUpdatedAt": "2026-12-23T12:08:14.358386-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
