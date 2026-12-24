@@ -7287,6 +7287,45 @@
   },
   "ticketsRaw": [
     {
+      "n": "99919165",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "Arrependimento",
+      "sk": "TI1837-2",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 665.9
+    },
+    {
+      "n": "99919164",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "Não entregue pela Transportadora ",
+      "sk": "TI1562",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Atendimento SAC",
+      "st": "Novo",
+      "vl": 1592.04
+    },
+    {
+      "n": "99919163",
+      "d": "23/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1607",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1837.09
+    },
+    {
       "n": "99919162",
       "d": "23/12/2026",
       "ym": "2026-12",
@@ -7323,7 +7362,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919159",
@@ -7750,7 +7789,7 @@
       "sk": "TI1571",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Atendimento SAC",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 1158.44
     },
@@ -8136,7 +8175,7 @@
       "d": "22/12/2026",
       "ym": "2026-12",
       "lj": "",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "",
       "tr": "Total Express",
       "pr": "—",
@@ -9039,7 +9078,7 @@
       "pr": "—",
       "gr": "Reivindicação de AaZ",
       "st": "Pendente",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919022",
@@ -9091,7 +9130,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1567.2
+      "vl": 1567.02
     },
     {
       "n": "99919017",
@@ -9104,7 +9143,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919016",
@@ -9221,7 +9260,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919006",
@@ -9507,7 +9546,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1837.09
+      "vl": 1837.9
     },
     {
       "n": "99918977",
@@ -9930,7 +9969,7 @@
       "d": "15/12/2026",
       "ym": "2026-12",
       "lj": "Amazon",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "TI1881",
       "tr": "Rio Express",
       "pr": "—",
@@ -10209,7 +10248,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99918914",
@@ -10417,7 +10456,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1543.05
+      "vl": 1543.5
     },
     {
       "n": "99918894",
@@ -10482,7 +10521,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1149.9
+      "vl": 1149.09
     },
     {
       "n": "99918889",
@@ -10710,13 +10749,13 @@
       "d": "11/12/2026",
       "ym": "2026-12",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "TI1695",
       "tr": "Total Express",
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1302.8
+      "vl": 1302.08
     },
     {
       "n": "99918871",
@@ -11678,7 +11717,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1335.4
+      "vl": 1335.04
     },
     {
       "n": "99918778",
@@ -11717,7 +11756,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1285.09
+      "vl": 1285.9
     },
     {
       "n": "99918775",
@@ -11782,7 +11821,7 @@
       "pr": "—",
       "gr": "Envio de Produto",
       "st": "Pendente",
-      "vl": 1287.7
+      "vl": 1287.07
     },
     {
       "n": "99918769",
@@ -11821,7 +11860,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Novo",
-      "vl": 1501.08
+      "vl": 1501.8
     },
     {
       "n": "99918765",
@@ -11932,7 +11971,7 @@
       "d": "03/12/2026",
       "ym": "2026-12",
       "lj": "Amazon",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "SS002",
       "tr": "Total Express",
       "pr": "—",
@@ -12016,7 +12055,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1219.1
+      "vl": 1219.01
     },
     {
       "n": "99918734",
@@ -12634,7 +12673,7 @@
       "d": "27/11/2026",
       "ym": "2026-11",
       "lj": "Amazon",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "TI1563",
       "tr": "Total Express",
       "pr": "—",
@@ -13232,7 +13271,7 @@
       "d": "18/11/2026",
       "ym": "2026-11",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "TI1565",
       "tr": "Total Express",
       "pr": "—",
@@ -13895,7 +13934,7 @@
       "d": "30/10/2026",
       "ym": "2026-10",
       "lj": "Casas Bahia/Via Varejo",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "TI1556",
       "tr": "Total Express",
       "pr": "—",
@@ -14294,19 +14333,6 @@
       "vl": 2053.57
     },
     {
-      "n": "99918155",
-      "d": "21/10/2026",
-      "ym": "2026-10",
-      "lj": "Loja Sanbox",
-      "pb": "Extravio Transportadora própria",
-      "sk": "SS001",
-      "tr": "Total Express",
-      "pr": "—",
-      "gr": "Débitos Transportadoras",
-      "st": "Pendente",
-      "vl": 895.52
-    },
-    {
       "n": "99918154",
       "d": "21/10/2026",
       "ym": "2026-10",
@@ -14415,7 +14441,7 @@
       "d": "19/10/2026",
       "ym": "2026-10",
       "lj": "Loja Sanbox",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "SS001OUT",
       "tr": "Total Express",
       "pr": "—",
@@ -14541,19 +14567,6 @@
       "vl": 794.57
     },
     {
-      "n": "99918045",
-      "d": "13/10/2026",
-      "ym": "2026-10",
-      "lj": "Amazon",
-      "pb": "Atraso de Entrega",
-      "sk": "TI838",
-      "tr": "Total Express",
-      "pr": "—",
-      "gr": "Débitos Transportadoras",
-      "st": "Em andamento",
-      "vl": 674.04
-    },
-    {
       "n": "99918031",
       "d": "09/10/2026",
       "ym": "2026-10",
@@ -14636,7 +14649,7 @@
       "d": "07/10/2026",
       "ym": "2026-10",
       "lj": "Shopee",
-      "pb": "Cliente Desconhece a Compra",
+      "pb": "Cliente Desconhece a Compra ",
       "sk": "TI1571",
       "tr": "Alfa Transportes",
       "pr": "—",
@@ -14779,7 +14792,7 @@
       "d": "01/10/2026",
       "ym": "2026-10",
       "lj": "Amazon",
-      "pb": "Prazo de Retirada Expirado",
+      "pb": "Prazo de Retirada Expirado ",
       "sk": "TI1078",
       "tr": "Total Express",
       "pr": "—",
@@ -14799,19 +14812,6 @@
       "gr": "Débitos Transportadoras",
       "st": "Novo",
       "vl": 1716.61
-    },
-    {
-      "n": "99917880",
-      "d": "30/09/2026",
-      "ym": "2026-09",
-      "lj": "Shopee",
-      "pb": "Desconhece a Entrega",
-      "sk": "TI1675",
-      "tr": "Total Express",
-      "pr": "—",
-      "gr": "Débitos Transportadoras",
-      "st": "Em andamento",
-      "vl": 1084.99
     },
     {
       "n": "99917876",
@@ -15100,19 +15100,6 @@
       "vl": 1029.9
     },
     {
-      "n": "99917698",
-      "d": "17/09/2026",
-      "ym": "2026-09",
-      "lj": "Casas Bahia/Via Varejo",
-      "pb": "Desconhece a Entrega",
-      "sk": "TI1523",
-      "tr": "Total Express",
-      "pr": "—",
-      "gr": "Débitos Transportadoras",
-      "st": "Em andamento",
-      "vl": 624.4
-    },
-    {
       "n": "99917697",
       "d": "17/09/2026",
       "ym": "2026-09",
@@ -15175,7 +15162,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1732.05
+      "vl": 1732.5
     },
     {
       "n": "99917638",
@@ -15403,13 +15390,13 @@
       "d": "25/08/2026",
       "ym": "2026-08",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "TI1378",
       "tr": "Total Express",
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1032.4
+      "vl": 1032.04
     },
     {
       "n": "99917358",
@@ -15650,7 +15637,7 @@
       "d": "05/08/2026",
       "ym": "2026-08",
       "lj": "Shopee",
-      "pb": "Não entregue pela Transportadora",
+      "pb": "Não entregue pela Transportadora ",
       "sk": "TI1276/TI287-1",
       "tr": "Alfa Transportes",
       "pr": "—",
@@ -15708,14 +15695,14 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1691.6
+      "vl": 1691.06
     },
     {
       "n": "99917016",
       "d": "28/07/2026",
       "ym": "2026-07",
       "lj": "Amazon",
-      "pb": "Cliente Desconhece a Compra",
+      "pb": "Cliente Desconhece a Compra ",
       "sk": "TI516",
       "tr": "Total Express",
       "pr": "—",
@@ -15878,19 +15865,6 @@
       "gr": "Jurídico",
       "st": "Novo",
       "vl": 1324.9
-    },
-    {
-      "n": "99916757",
-      "d": "09/07/2026",
-      "ym": "2026-07",
-      "lj": "Casas Bahia/Via Varejo",
-      "pb": "Arrependimento",
-      "sk": "TI1078",
-      "tr": "Total Express",
-      "pr": "—",
-      "gr": "Débitos Transportadoras",
-      "st": "Em andamento",
-      "vl": 999.9
     },
     {
       "n": "99916750",
@@ -16202,7 +16176,7 @@
       "pr": "—",
       "gr": "Prejuízos / Perdas",
       "st": "Novo",
-      "vl": 1399.02
+      "vl": 1399.2
     },
     {
       "n": "99916241",
@@ -16313,7 +16287,7 @@
       "d": "20/05/2026",
       "ym": "2026-05",
       "lj": "Shopee",
-      "pb": "Cliente Desconhece a Compra",
+      "pb": "Cliente Desconhece a Compra ",
       "sk": "SS002",
       "tr": "Total Express",
       "pr": "—",
@@ -16907,19 +16881,6 @@
       "vl": 642.08
     },
     {
-      "n": "99914998",
-      "d": "24/02/2026",
-      "ym": "2026-02",
-      "lj": "Amazon",
-      "pb": "Cancelado pelo Marketplace",
-      "sk": "TI1642",
-      "tr": "Correios",
-      "pr": "—",
-      "gr": "Jurídico",
-      "st": "Novo",
-      "vl": 642.08
-    },
-    {
       "n": "99914995",
       "d": "24/02/2026",
       "ym": "2026-02",
@@ -17099,7 +17060,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1042.6
+      "vl": 1042.06
     },
     {
       "n": "99914718",
@@ -17242,7 +17203,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1013.08
+      "vl": 1013.8
     },
     {
       "n": "99914563",
@@ -17295,19 +17256,6 @@
       "gr": "Jurídico",
       "st": "Novo",
       "vl": 1167.9
-    },
-    {
-      "n": "99914498",
-      "d": "29/01/2026",
-      "ym": "2026-01",
-      "lj": "Casas Bahia/Via Varejo",
-      "pb": "Suspensão de Entrega",
-      "sk": "TI1563",
-      "tr": "Total Express",
-      "pr": "—",
-      "gr": "Débitos Transportadoras",
-      "st": "Pendente",
-      "vl": 619.12
     },
     {
       "n": "99914497",
@@ -17414,19 +17362,6 @@
       "vl": 1047.39
     },
     {
-      "n": "99914344",
-      "d": "22/01/2026",
-      "ym": "2026-01",
-      "lj": "Shopee",
-      "pb": "Atraso de Entrega",
-      "sk": "TI1332",
-      "tr": "Total Express",
-      "pr": "—",
-      "gr": "Débitos Transportadoras",
-      "st": "Pendente",
-      "vl": 858.46
-    },
-    {
       "n": "99914305",
       "d": "20/01/2026",
       "ym": "2026-01",
@@ -17437,7 +17372,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1848.09
+      "vl": 1848.9
     },
     {
       "n": "99914299",
@@ -17679,7 +17614,7 @@
       "ym": "2025-12",
       "lj": "Mercado Livre",
       "pb": "Não Entregue Marketplace",
-      "sk": "TI1656 / TI1656-1",
+      "sk": "TI1656/ TI1656-1",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -17757,7 +17692,7 @@
       "ym": "2025-12",
       "lj": "Mercado Livre",
       "pb": "Arrependimento",
-      "sk": "TI838 / TI287-1",
+      "sk": "TI838/ TI287-1",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -17996,7 +17931,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Em andamento",
-      "vl": 1661.08
+      "vl": 1661.8
     },
     {
       "n": "99913106",
@@ -18134,7 +18069,7 @@
       "ym": "2025-10",
       "lj": "Mercado Livre",
       "pb": "Arrependimento",
-      "sk": "TI673 / TI733-2/ TI287-2",
+      "sk": "TI673/ TI733-2/ TI287-2",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -18516,7 +18451,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1527.9
+      "vl": 1527.09
     },
     {
       "n": "99911782",
@@ -18537,7 +18472,7 @@
       "ym": "2025-07",
       "lj": "Mercado Livre",
       "pb": "Arrependimento",
-      "sk": "TI673 / TI287 / TI733",
+      "sk": "TI673/ TI287/ TI733",
       "tr": "Mercado Envios",
       "pr": "—",
       "gr": "Em análise",
@@ -18576,7 +18511,7 @@
       "ym": "2025-07",
       "lj": "Mercado Livre",
       "pb": "Arrependimento",
-      "sk": "TI673 / TI287 / TI733",
+      "sk": "TI673/ TI287/ TI733",
       "tr": "Correios",
       "pr": "—",
       "gr": "Financeiro Standby",
@@ -18615,7 +18550,7 @@
       "ym": "2025-07",
       "lj": "Kabum",
       "pb": "Arrependimento",
-      "sk": "TI673 / TI287 / TI733",
+      "sk": "TI673/ TI287/ TI733",
       "tr": "Total Express",
       "pr": "—",
       "gr": "Financeiro Standby",
@@ -18862,7 +18797,7 @@
       "ym": "2025-06",
       "lj": "Mercado Livre",
       "pb": "RMA",
-      "sk": "TI1078 / TI287-2",
+      "sk": "TI1078/ TI287-2",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -19096,7 +19031,7 @@
       "ym": "2025-04",
       "lj": "Mercado Livre",
       "pb": "Suspensão de Entrega",
-      "sk": "TI673 /TI733-2 / TI287-2",
+      "sk": "TI673/TI733-2/ TI287-2",
       "tr": "Correios",
       "pr": "—",
       "gr": "Em análise",
@@ -19200,7 +19135,7 @@
       "ym": "2025-02",
       "lj": "Magalu",
       "pb": "Não Entregue Marketplace",
-      "sk": "TI1388 / TI287-1",
+      "sk": "TI1388/ TI287-1",
       "tr": "Correios",
       "pr": "—",
       "gr": "Financeiro Standby",
@@ -19291,7 +19226,7 @@
       "ym": "2025-01",
       "lj": "Mercado Livre",
       "pb": "Insatisfação Compra",
-      "sk": "TI673 / TI287-2",
+      "sk": "TI673/ TI287-2",
       "tr": "",
       "pr": "—",
       "gr": "Financeiro Standby",
@@ -19330,7 +19265,7 @@
       "ym": "2025-01",
       "lj": "Amazon",
       "pb": "Insatisfação Compra",
-      "sk": "TI1078 / TI287-2",
+      "sk": "TI1078/ TI287-2",
       "tr": "Correios",
       "pr": "Média",
       "gr": "Financeiro Standby",
@@ -19837,7 +19772,7 @@
       "ym": "2024-10",
       "lj": "",
       "pb": "Danificado Transporte Marketplace",
-      "sk": "TI1078 / TI287",
+      "sk": "TI1078/ TI287",
       "tr": "",
       "pr": "—",
       "gr": "Jurídico",
@@ -19894,7 +19829,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Em andamento",
-      "vl": 1671.1
+      "vl": 1671.01
     },
     {
       "n": "99908766",
@@ -19902,7 +19837,7 @@
       "ym": "2024-10",
       "lj": "",
       "pb": "Danificado Transporte Marketplace",
-      "sk": "TI1146 / TI287",
+      "sk": "TI1146/ TI287",
       "tr": "",
       "pr": "—",
       "gr": "Jurídico",
@@ -20292,7 +20227,7 @@
       "ym": "2024-08",
       "lj": "Magalu",
       "pb": "RMA",
-      "sk": "TI1078 / TI287",
+      "sk": "TI1078/ TI287",
       "tr": "Correios",
       "pr": "Baixa",
       "gr": "Atendimento ao cliente",
@@ -20305,7 +20240,7 @@
       "ym": "2024-08",
       "lj": "Mercado Livre",
       "pb": "RMA",
-      "sk": "TI1121 / TI287",
+      "sk": "TI1121/ TI287",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -20370,7 +20305,7 @@
       "ym": "2024-07",
       "lj": "Mercado Livre",
       "pb": "RMA",
-      "sk": "TI1146 / TI287",
+      "sk": "TI1146/ TI287",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -20461,7 +20396,7 @@
       "ym": "2024-03",
       "lj": "Mercado Livre",
       "pb": "RMA",
-      "sk": "TI673 ; TI733",
+      "sk": "TI673; TI733",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -22744,7 +22679,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-23T17:37:56.517141-03:00",
+  "ticketsRawUpdatedAt": "2026-12-23T21:18:25.711589-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
