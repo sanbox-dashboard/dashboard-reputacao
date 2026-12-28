@@ -7495,6 +7495,45 @@
   },
   "ticketsRaw": [
     {
+      "n": "99919219",
+      "d": "28/12/2026",
+      "ym": "2026-12",
+      "lj": "Amazon",
+      "pb": "Cancelamento por Arrependimento Após o Envio",
+      "sk": "TI1664",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1447.0
+    },
+    {
+      "n": "99919218",
+      "d": "28/12/2026",
+      "ym": "2026-12",
+      "lj": "Shopee",
+      "pb": "RMA",
+      "sk": "TI1667",
+      "tr": "Brasil Web",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1041.3
+    },
+    {
+      "n": "99919217",
+      "d": "28/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "Não Entregue Marketplace",
+      "sk": "TI1602",
+      "tr": "Mercado Envios",
+      "pr": "—",
+      "gr": "Monitoramento Devolução",
+      "st": "Novo",
+      "vl": 1159.9
+    },
+    {
       "n": "99919216",
       "d": "28/12/2026",
       "ym": "2026-12",
@@ -8181,7 +8220,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1592.4
+      "vl": 1592.04
     },
     {
       "n": "99919163",
@@ -8194,7 +8233,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1837.9
+      "vl": 1837.09
     },
     {
       "n": "99919162",
@@ -8233,7 +8272,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919159",
@@ -9975,7 +10014,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1567.2
+      "vl": 1567.02
     },
     {
       "n": "99919017",
@@ -9988,7 +10027,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919016",
@@ -10105,7 +10144,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919006",
@@ -10339,7 +10378,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1002.05
+      "vl": 1002.5
     },
     {
       "n": "99918982",
@@ -10391,7 +10430,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1837.09
+      "vl": 1837.9
     },
     {
       "n": "99918977",
@@ -11093,7 +11132,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99918914",
@@ -11301,7 +11340,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1543.05
+      "vl": 1543.5
     },
     {
       "n": "99918894",
@@ -11366,7 +11405,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1149.9
+      "vl": 1149.09
     },
     {
       "n": "99918889",
@@ -12549,7 +12588,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1335.04
+      "vl": 1335.4
     },
     {
       "n": "99918778",
@@ -12679,7 +12718,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Novo",
-      "vl": 1501.08
+      "vl": 1501.8
     },
     {
       "n": "99918765",
@@ -12781,7 +12820,7 @@
       "sk": "TI1529",
       "tr": "Alfa Transportes",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
+      "gr": "Financeiro (Estorno)",
       "st": "Novo",
       "vl": 1707.43
     },
@@ -12874,7 +12913,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Pendente",
-      "vl": 1219.1
+      "vl": 1219.01
     },
     {
       "n": "99918734",
@@ -13485,7 +13524,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918638",
@@ -16215,7 +16254,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1032.4
+      "vl": 1032.04
     },
     {
       "n": "99917358",
@@ -16514,7 +16553,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1691.6
+      "vl": 1691.06
     },
     {
       "n": "99917016",
@@ -18321,7 +18360,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Pendente",
-      "vl": 1000.9
+      "vl": 1000.09
     },
     {
       "n": "99914206",
@@ -18711,7 +18750,7 @@
       "pr": "—",
       "gr": "Financeiro Standby",
       "st": "Novo",
-      "vl": 1525.9
+      "vl": 1525.09
     },
     {
       "n": "99913169",
@@ -19322,7 +19361,7 @@
       "pr": "—",
       "gr": "Em análise",
       "st": "Novo",
-      "vl": 1572.06
+      "vl": 1572.6
     },
     {
       "n": "99911694",
@@ -23498,7 +23537,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-28T11:25:22.785044-03:00",
+  "ticketsRawUpdatedAt": "2026-12-28T12:08:13.389893-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -34980,7 +35019,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-6193902-4825059",
@@ -35320,7 +35359,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "2000015984855067",
@@ -37837,9 +37876,26 @@
       "total": 327.41,
       "valor_real_fechado": 0.0,
       "aceito": false
+    },
+    {
+      "pedido": "26120787JJV4BY",
+      "data": "06/12/2026",
+      "ym": "2026-12",
+      "canal": "shopee",
+      "canal_raw": "Shopee",
+      "sku": "TI1667",
+      "valor_pedido": 934.78,
+      "custo": 613.76,
+      "problema": "Insatisfação",
+      "pct_desc": 20.0,
+      "desc_sug": 122.75,
+      "frete": 260.79,
+      "total": 383.54,
+      "valor_real_fechado": 150.0,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-28T11:38:50.782579-03:00",
+  "descontosUpdatedAt": "2026-12-28T12:08:13.389893-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -38372,7 +38428,7 @@
       },
       "mercadolivre": {
         "count": 78,
-        "countAceito": 54,
+        "countAceito": 55,
         "descontoTotal": 8962.89,
         "custoTotal": 90069.97,
         "valorPedidoTotal": 138962.32,
@@ -38383,7 +38439,7 @@
       },
       "shopee": {
         "count": 4,
-        "countAceito": 2,
+        "countAceito": 3,
         "descontoTotal": 1460.0,
         "custoTotal": 2861.02,
         "valorPedidoTotal": 5027.12,
@@ -38417,15 +38473,15 @@
         "pctDescontoSobreVendaCanal": 0.105
       },
       "shopee": {
-        "count": 6,
+        "count": 7,
         "countAceito": 3,
-        "descontoTotal": 1240.0,
-        "custoTotal": 4101.13,
-        "valorPedidoTotal": 6419.42,
-        "pctDescontoSobreCusto": 30.24,
-        "pctDescontoSobreVenda": 19.32,
+        "descontoTotal": 1390.0,
+        "custoTotal": 4714.89,
+        "valorPedidoTotal": 7354.2,
+        "pctDescontoSobreCusto": 29.48,
+        "pctDescontoSobreVenda": 18.9,
         "vendaTotalCanal": 642862.16,
-        "pctDescontoSobreVendaCanal": 0.1929
+        "pctDescontoSobreVendaCanal": 0.2162
       },
       "amazon": {
         "count": 5,
