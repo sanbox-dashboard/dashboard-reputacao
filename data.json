@@ -7443,8 +7443,8 @@
     "2026-12-28": {
       "mercadolivre": {
         "metrics": {},
-        "ts": "2026-12-28T10:08:52.997483-03:00",
-        "tickets": 7,
+        "ts": "2026-12-28T10:38:27.004509-03:00",
+        "tickets": 2,
         "sacForaPrazo": 0,
         "casosCriticos": 20,
         "solicitacaoDevolucaoAmarelo": 0,
@@ -7747,7 +7747,7 @@
       "ym": "2026-12",
       "lj": "Shopee",
       "pb": "Atraso de Entrega",
-      "sk": "225174.0",
+      "sk": "225174",
       "tr": "Rio Express",
       "pr": "—",
       "gr": "Solicitação de Devolução",
@@ -23394,7 +23394,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-28T10:08:52.997483-03:00",
+  "ticketsRawUpdatedAt": "2026-12-28T10:38:27.004509-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
