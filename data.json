@@ -7439,6 +7439,58 @@
         "solicitacaoDevolucaoVermelho": 0,
         "solicitacaoDevolucao": 0
       }
+    },
+    "2026-12-28": {
+      "mercadolivre": {
+        "metrics": {},
+        "ts": "2026-12-28T08:08:13.459781-03:00",
+        "tickets": 20,
+        "sacForaPrazo": 0,
+        "casosCriticos": 20,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 3,
+        "solicitacaoDevolucao": 3
+      },
+      "amazon": {
+        "metrics": {},
+        "ts": "2026-12-28T08:08:13.459781-03:00",
+        "tickets": 1,
+        "sacForaPrazo": 2,
+        "casosCriticos": 2,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 4,
+        "solicitacaoDevolucao": 4
+      },
+      "magalu": {
+        "metrics": {},
+        "ts": "2026-12-28T08:08:13.459781-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 1,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 0,
+        "solicitacaoDevolucao": 0
+      },
+      "casasbahia": {
+        "metrics": {},
+        "ts": "2026-12-28T08:08:13.459781-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 1,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 0,
+        "solicitacaoDevolucao": 0
+      },
+      "shopee": {
+        "metrics": {},
+        "ts": "2026-12-28T08:08:13.459781-03:00",
+        "tickets": 0,
+        "sacForaPrazo": 0,
+        "casosCriticos": 0,
+        "solicitacaoDevolucaoAmarelo": 0,
+        "solicitacaoDevolucaoVermelho": 0,
+        "solicitacaoDevolucao": 0
+      }
     }
   },
   "ticketsRaw": [
@@ -16951,7 +17003,7 @@
       "ym": "2026-05",
       "lj": "Magalu",
       "pb": "Insatisfação Compra",
-      "sk": "TI673/ TI733-2/ TI287-2",
+      "sk": "TI673 / TI733-2 / TI287-2",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -18602,7 +18654,7 @@
       "ym": "2025-10",
       "lj": "Mercado Livre",
       "pb": "Arrependimento",
-      "sk": "TI673 / TI733-2/ TI287-2",
+      "sk": "TI673 / TI733-2 / TI287-2",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -18836,7 +18888,7 @@
       "ym": "2025-08",
       "lj": "Mercado Livre",
       "pb": "Arrependimento",
-      "sk": "TI1146  / TI287-2",
+      "sk": "TI1146 / TI287-2",
       "tr": "Jamef",
       "pr": "—",
       "gr": "Jurídico",
@@ -19564,7 +19616,7 @@
       "ym": "2025-04",
       "lj": "Mercado Livre",
       "pb": "Suspensão de Entrega",
-      "sk": "TI673 /TI733-2 / TI287-2",
+      "sk": "TI673/TI733-2 / TI287-2",
       "tr": "Correios",
       "pr": "—",
       "gr": "Em análise",
@@ -20318,7 +20370,7 @@
       "ym": "2024-10",
       "lj": "",
       "pb": "Insatisfação Compra",
-      "sk": "TI675/ TI733/TI287-2",
+      "sk": "TI675 / TI733/TI287-2",
       "tr": "",
       "pr": "—",
       "gr": "Jurídico",
@@ -20929,7 +20981,7 @@
       "ym": "2024-03",
       "lj": "Mercado Livre",
       "pb": "RMA",
-      "sk": "TI673 ; TI733",
+      "sk": "TI673; TI733",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -20942,7 +20994,7 @@
       "ym": "2024-03",
       "lj": "Magalu",
       "pb": "Endereço Incorreto",
-      "sk": "TI1193  TI287-3",
+      "sk": "TI1193 TI287-3",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -23212,7 +23264,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-27T18:29:49.594071-03:00",
+  "ticketsRawUpdatedAt": "2026-12-28T08:08:13.459781-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
