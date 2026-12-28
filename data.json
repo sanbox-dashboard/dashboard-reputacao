@@ -37449,8 +37449,8 @@
       "desc_sug": 187.63,
       "frete": 278.53,
       "total": 466.16,
-      "valor_real_fechado": 0.0,
-      "aceito": false
+      "valor_real_fechado": 250.0,
+      "aceito": true
     },
     {
       "pedido": "2000020251004002",
@@ -37893,9 +37893,26 @@
       "total": 383.54,
       "valor_real_fechado": 150.0,
       "aceito": false
+    },
+    {
+      "pedido": "2000020029813184",
+      "data": "06/12/2026",
+      "ym": "2026-12",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1667",
+      "valor_pedido": 972.3,
+      "custo": 613.76,
+      "problema": "Avaria",
+      "pct_desc": 30.0,
+      "desc_sug": 184.13,
+      "frete": 182.4,
+      "total": 366.53,
+      "valor_real_fechado": 0.0,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-28T12:08:13.389893-03:00",
+  "descontosUpdatedAt": "2026-12-28T12:39:03.305035-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -38428,14 +38445,14 @@
       },
       "mercadolivre": {
         "count": 78,
-        "countAceito": 55,
-        "descontoTotal": 8962.89,
+        "countAceito": 56,
+        "descontoTotal": 9212.89,
         "custoTotal": 90069.97,
         "valorPedidoTotal": 138962.32,
-        "pctDescontoSobreCusto": 9.95,
-        "pctDescontoSobreVenda": 6.45,
+        "pctDescontoSobreCusto": 10.23,
+        "pctDescontoSobreVenda": 6.63,
         "vendaTotalCanal": 4179971.52,
-        "pctDescontoSobreVendaCanal": 0.2144
+        "pctDescontoSobreVendaCanal": 0.2204
       },
       "shopee": {
         "count": 4,
@@ -38462,13 +38479,13 @@
     },
     "2026-12": {
       "mercadolivre": {
-        "count": 23,
+        "count": 24,
         "countAceito": 9,
         "descontoTotal": 1215.32,
-        "custoTotal": 18776.39,
-        "valorPedidoTotal": 32327.35,
-        "pctDescontoSobreCusto": 6.47,
-        "pctDescontoSobreVenda": 3.76,
+        "custoTotal": 19390.15,
+        "valorPedidoTotal": 33299.65,
+        "pctDescontoSobreCusto": 6.27,
+        "pctDescontoSobreVenda": 3.65,
         "vendaTotalCanal": 1157604.28,
         "pctDescontoSobreVendaCanal": 0.105
       },
