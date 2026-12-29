@@ -38571,9 +38571,26 @@
       "total": 444.92,
       "valor_real_fechado": 350.0,
       "aceito": false
+    },
+    {
+      "pedido": "2000020193494690",
+      "data": "13/12/2026",
+      "ym": "2026-12",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1705",
+      "valor_pedido": 1831.5,
+      "custo": 1367.1,
+      "problema": "Avaria",
+      "pct_desc": 30.0,
+      "desc_sug": 410.13,
+      "frete": 0.0,
+      "total": 410.13,
+      "valor_real_fechado": 347.02,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-29T09:08:22.797338-03:00",
+  "descontosUpdatedAt": "2026-12-29T09:37:58.992681-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -39140,15 +39157,15 @@
     },
     "2026-12": {
       "mercadolivre": {
-        "count": 23,
+        "count": 24,
         "countAceito": 9,
-        "descontoTotal": 1215.32,
-        "custoTotal": 18298.77,
-        "valorPedidoTotal": 31624.75,
-        "pctDescontoSobreCusto": 6.64,
-        "pctDescontoSobreVenda": 3.84,
+        "descontoTotal": 1562.34,
+        "custoTotal": 19665.87,
+        "valorPedidoTotal": 33456.25,
+        "pctDescontoSobreCusto": 7.94,
+        "pctDescontoSobreVenda": 4.67,
         "vendaTotalCanal": 1157604.28,
-        "pctDescontoSobreVendaCanal": 0.105
+        "pctDescontoSobreVendaCanal": 0.135
       },
       "shopee": {
         "count": 9,
