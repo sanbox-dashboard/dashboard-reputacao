@@ -19746,7 +19746,7 @@
       "ym": "2025-08",
       "lj": "Mercado Livre",
       "pb": "Arrependimento",
-      "sk": "TI1146  / TI287-2",
+      "sk": "TI1146 / TI287-2",
       "tr": "Jamef",
       "pr": "—",
       "gr": "Jurídico",
@@ -21852,7 +21852,7 @@
       "ym": "2024-03",
       "lj": "Magalu",
       "pb": "Endereço Incorreto",
-      "sk": "TI1193  TI287-3",
+      "sk": "TI1193 TI287-3",
       "tr": "Correios",
       "pr": "—",
       "gr": "Jurídico",
@@ -24122,7 +24122,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-29T10:08:05.352479-03:00",
+  "ticketsRawUpdatedAt": "2026-12-29T10:37:50.960605-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
