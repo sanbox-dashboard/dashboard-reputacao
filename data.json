@@ -7525,10 +7525,10 @@
       },
       "casasbahia": {
         "metrics": {},
-        "ts": "2026-12-29T14:08:02.217523-03:00",
+        "ts": "2026-12-29T14:38:01.193069-03:00",
         "tickets": 0,
         "sacForaPrazo": 0,
-        "casosCriticos": 0,
+        "casosCriticos": 1,
         "solicitacaoDevolucaoAmarelo": 0,
         "solicitacaoDevolucaoVermelho": 0,
         "solicitacaoDevolucao": 0
@@ -38872,9 +38872,43 @@
       "total": 201.17,
       "valor_real_fechado": 0.0,
       "aceito": false
+    },
+    {
+      "pedido": "2000020340430022",
+      "data": "19/12/2026",
+      "ym": "2026-12",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1525",
+      "valor_pedido": 965.9,
+      "custo": 588.34,
+      "problema": "Avaria",
+      "pct_desc": 30.0,
+      "desc_sug": 176.5,
+      "frete": 0.0,
+      "total": 176.5,
+      "valor_real_fechado": 0.0,
+      "aceito": false
+    },
+    {
+      "pedido": "2000020289979998",
+      "data": "17/12/2026",
+      "ym": "2026-12",
+      "canal": "mercadolivre",
+      "canal_raw": "Mercado Livre",
+      "sku": "TI1885",
+      "valor_pedido": 883.41,
+      "custo": 522.15,
+      "problema": "Avaria",
+      "pct_desc": 30.0,
+      "desc_sug": 156.65,
+      "frete": 0.0,
+      "total": 156.65,
+      "valor_real_fechado": 0.0,
+      "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-29T14:08:02.217523-03:00",
+  "descontosUpdatedAt": "2026-12-29T14:38:01.193069-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -39441,13 +39475,13 @@
     },
     "2026-12": {
       "mercadolivre": {
-        "count": 28,
+        "count": 30,
         "countAceito": 10,
         "descontoTotal": 1762.23,
-        "custoTotal": 23892.59,
-        "valorPedidoTotal": 39926.24,
-        "pctDescontoSobreCusto": 7.38,
-        "pctDescontoSobreVenda": 4.41,
+        "custoTotal": 25003.08,
+        "valorPedidoTotal": 41775.55,
+        "pctDescontoSobreCusto": 7.05,
+        "pctDescontoSobreVenda": 4.22,
         "vendaTotalCanal": 1157604.28,
         "pctDescontoSobreVendaCanal": 0.1522
       },
