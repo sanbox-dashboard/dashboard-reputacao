@@ -7525,10 +7525,10 @@
       },
       "casasbahia": {
         "metrics": {},
-        "ts": "2026-12-29T19:08:12.349528-03:00",
+        "ts": "2026-12-29T19:38:04.861334-03:00",
         "tickets": 0,
         "sacForaPrazo": 0,
-        "casosCriticos": 0,
+        "casosCriticos": 1,
         "solicitacaoDevolucaoAmarelo": 0,
         "solicitacaoDevolucaoVermelho": 0,
         "solicitacaoDevolucao": 0
@@ -9099,7 +9099,7 @@
       "ym": "2026-12",
       "lj": "Shopee",
       "pb": "Atraso de Entrega",
-      "sk": "225174.0",
+      "sk": "225174",
       "tr": "Rio Express",
       "pr": "—",
       "gr": "Solicitação de Devolução",
@@ -24499,7 +24499,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-29T18:08:19.275296-03:00",
+  "ticketsRawUpdatedAt": "2026-12-29T19:38:04.861334-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
@@ -35981,7 +35981,7 @@
       "frete": 44.79,
       "total": 140.39,
       "valor_real_fechado": 130.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "702-6193902-4825059",
@@ -36321,7 +36321,7 @@
       "frete": 0.0,
       "total": 184.13,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "2000015984855067",
@@ -39180,7 +39180,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-29T18:08:19.275296-03:00",
+  "descontosUpdatedAt": "2026-12-29T19:38:04.861334-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -39713,7 +39713,7 @@
       },
       "mercadolivre": {
         "count": 79,
-        "countAceito": 56,
+        "countAceito": 57,
         "descontoTotal": 9212.89,
         "custoTotal": 90695.41,
         "valorPedidoTotal": 140505.86,
@@ -39724,7 +39724,7 @@
       },
       "shopee": {
         "count": 4,
-        "countAceito": 2,
+        "countAceito": 3,
         "descontoTotal": 1460.0,
         "custoTotal": 2861.02,
         "valorPedidoTotal": 5027.12,
