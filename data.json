@@ -7547,6 +7547,71 @@
   },
   "ticketsRaw": [
     {
+      "n": "99919293",
+      "d": "29/12/2026",
+      "ym": "2026-12",
+      "lj": "Casas Bahia/Via Varejo",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1690",
+      "tr": "Rio Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1845.68
+    },
+    {
+      "n": "99919292",
+      "d": "29/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "Arrependimento",
+      "sk": "TI1698",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1864.9
+    },
+    {
+      "n": "99919291",
+      "d": "29/12/2026",
+      "ym": "2026-12",
+      "lj": "Casas Bahia/Via Varejo",
+      "pb": "Arrependimento",
+      "sk": "SS005",
+      "tr": "Total Express",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 502.96
+    },
+    {
+      "n": "99919290",
+      "d": "29/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "Atraso de Entrega",
+      "sk": "TI1602",
+      "tr": "Atual",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1558.0
+    },
+    {
+      "n": "99919289",
+      "d": "29/12/2026",
+      "ym": "2026-12",
+      "lj": "Mercado Livre",
+      "pb": "RMA",
+      "sk": "TI1562",
+      "tr": "Alfa Transportes",
+      "pr": "—",
+      "gr": "Solicitação de Devolução",
+      "st": "Novo",
+      "vl": 1745.9
+    },
+    {
       "n": "99919288",
       "d": "29/12/2026",
       "ym": "2026-12",
@@ -7635,7 +7700,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1688.9
+      "vl": 1688.09
     },
     {
       "n": "99919281",
@@ -7700,7 +7765,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919276",
@@ -7778,7 +7843,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1782.09
+      "vl": 1782.9
     },
     {
       "n": "99919270",
@@ -7830,7 +7895,7 @@
       "pr": "—",
       "gr": "Reivindicação de AaZ",
       "st": "Novo",
-      "vl": 1285.9
+      "vl": 1285.09
     },
     {
       "n": "99919266",
@@ -7895,7 +7960,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1721.09
+      "vl": 1721.9
     },
     {
       "n": "99919261",
@@ -8375,7 +8440,7 @@
       "tr": "Rio Express",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 972.3
     },
     {
@@ -8764,7 +8829,7 @@
       "sk": "TI1667",
       "tr": "Shopee Xpress",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 986.9
     },
@@ -8808,19 +8873,6 @@
       "vl": 836.9
     },
     {
-      "n": "99919188",
-      "d": "26/12/2026",
-      "ym": "2026-12",
-      "lj": "Shopee",
-      "pb": "Atraso de Entrega",
-      "sk": "TI1571",
-      "tr": "Rio Express",
-      "pr": "—",
-      "gr": "Solicitação de Devolução",
-      "st": "Novo",
-      "vl": 997.52
-    },
-    {
       "n": "99919187",
       "d": "26/12/2026",
       "ym": "2026-12",
@@ -8832,19 +8884,6 @@
       "gr": "Solicitação de Devolução",
       "st": "Novo",
       "vl": 1564.11
-    },
-    {
-      "n": "99919186",
-      "d": "26/12/2026",
-      "ym": "2026-12",
-      "lj": "Shopee",
-      "pb": "Atraso de Entrega",
-      "sk": "SS005",
-      "tr": "Shopee Xpress",
-      "pr": "—",
-      "gr": "Solicitação de Devolução",
-      "st": "Novo",
-      "vl": 417.91
     },
     {
       "n": "99919185",
@@ -9247,7 +9286,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1849.09
+      "vl": 1849.9
     },
     {
       "n": "99919153",
@@ -10329,19 +10368,6 @@
       "vl": 1693.0
     },
     {
-      "n": "99919065",
-      "d": "21/12/2026",
-      "ym": "2026-12",
-      "lj": "Shopee",
-      "pb": "Arrependimento",
-      "sk": "SS002",
-      "tr": "Shopee Xpress",
-      "pr": "—",
-      "gr": "Solicitação de Devolução",
-      "st": "Novo",
-      "vl": 867.45
-    },
-    {
       "n": "99919064",
       "d": "21/12/2026",
       "ym": "2026-12",
@@ -10363,7 +10389,7 @@
       "sk": "SS005",
       "tr": "Shopee Xpress",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 439.9
     },
@@ -10532,7 +10558,7 @@
       "sk": "SS005",
       "tr": "Shopee Xpress",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 417.91
     },
@@ -10753,7 +10779,7 @@
       "sk": "SS005",
       "tr": "Shopee Xpress",
       "pr": "—",
-      "gr": "Solicitação de Devolução",
+      "gr": "Monitoramento Devolução",
       "st": "Novo",
       "vl": 398.91
     },
@@ -10820,7 +10846,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1567.2
+      "vl": 1567.02
     },
     {
       "n": "99919022",
@@ -10885,7 +10911,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.2
+      "vl": 1567.02
     },
     {
       "n": "99919016",
@@ -10910,7 +10936,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 769.9
     },
     {
@@ -10976,7 +11002,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1285.9
+      "vl": 1285.09
     },
     {
       "n": "99919008",
@@ -11041,7 +11067,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99919002",
@@ -11340,7 +11366,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1629.09
+      "vl": 1629.9
     },
     {
       "n": "99918972",
@@ -11912,7 +11938,7 @@
       "pr": "—",
       "gr": "Envio de Produto",
       "st": "Pendente",
-      "vl": 1118.9
+      "vl": 1118.09
     },
     {
       "n": "99918919",
@@ -11924,7 +11950,7 @@
       "tr": "Tecmar",
       "pr": "—",
       "gr": "Solicitação de Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 273.45
     },
     {
@@ -11977,7 +12003,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1567.02
+      "vl": 1567.2
     },
     {
       "n": "99918914",
@@ -12159,7 +12185,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1892.09
+      "vl": 1892.9
     },
     {
       "n": "99918895",
@@ -12198,7 +12224,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Em andamento",
-      "vl": 1139.3
+      "vl": 1139.03
     },
     {
       "n": "99918892",
@@ -12211,7 +12237,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1837.9
+      "vl": 1837.09
     },
     {
       "n": "99918891",
@@ -12237,7 +12263,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Pendente",
-      "vl": 1149.09
+      "vl": 1149.9
     },
     {
       "n": "99918889",
@@ -12276,7 +12302,7 @@
       "pr": "—",
       "gr": "Solicitação de Devolução",
       "st": "Novo",
-      "vl": 1567.02
+      "vl": 1.2
     },
     {
       "n": "99918886",
@@ -13315,7 +13341,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 769.9
     },
     {
@@ -13498,7 +13524,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Novo",
-      "vl": 1501.08
+      "vl": 1501.8
     },
     {
       "n": "99918765",
@@ -13627,7 +13653,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 1854.87
     },
     {
@@ -13822,7 +13848,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 1225.38
     },
     {
@@ -13900,7 +13926,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 1599.0
     },
     {
@@ -13978,7 +14004,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 1079.88
     },
     {
@@ -14212,7 +14238,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 1565.9
     },
     {
@@ -14264,7 +14290,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 1565.9
     },
     {
@@ -14395,7 +14421,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1555.4
+      "vl": 1555.04
     },
     {
       "n": "99918619",
@@ -14434,7 +14460,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918607",
@@ -14564,7 +14590,7 @@
       "pr": "—",
       "gr": "Envio de Produto",
       "st": "Em andamento",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918585",
@@ -14641,7 +14667,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Em andamento",
       "vl": 1057.18
     },
     {
@@ -14772,7 +14798,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918535",
@@ -14888,7 +14914,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Em andamento",
+      "st": "Pendente",
       "vl": 1015.72
     },
     {
@@ -14980,7 +15006,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Pendente",
-      "vl": 1028.08
+      "vl": 1028.8
     },
     {
       "n": "99918485",
@@ -14993,7 +15019,7 @@
       "pr": "—",
       "gr": "Monitoramento Devolução",
       "st": "Novo",
-      "vl": 1555.04
+      "vl": 1555.4
     },
     {
       "n": "99918484",
@@ -15239,7 +15265,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 792.91
     },
     {
@@ -15863,7 +15889,7 @@
       "tr": "Brasil Web",
       "pr": "—",
       "gr": "Monitoramento Devolução",
-      "st": "Novo",
+      "st": "Pendente",
       "vl": 821.02
     },
     {
@@ -15875,8 +15901,8 @@
       "sk": "TI1874",
       "tr": "Brasil Web",
       "pr": "—",
-      "gr": "Monitoramento Devolução",
-      "st": "Pendente",
+      "gr": "Débitos Transportadoras",
+      "st": "Novo",
       "vl": 1112.27
     },
     {
@@ -17294,7 +17320,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1424.09
+      "vl": 1424.9
     },
     {
       "n": "99917015",
@@ -18620,7 +18646,7 @@
       "pr": "—",
       "gr": "Financeiro Standby",
       "st": "Novo",
-      "vl": 1803.3
+      "vl": 1803.03
     },
     {
       "n": "99914760",
@@ -18906,7 +18932,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1049.08
+      "vl": 1049.8
     },
     {
       "n": "99914456",
@@ -19491,7 +19517,7 @@
       "pr": "—",
       "gr": "Jurídico",
       "st": "Novo",
-      "vl": 1053.9
+      "vl": 1053.09
     },
     {
       "n": "99913119",
@@ -19517,7 +19543,7 @@
       "pr": "—",
       "gr": "Débitos Transportadoras",
       "st": "Em andamento",
-      "vl": 1661.08
+      "vl": 1661.8
     },
     {
       "n": "99913106",
@@ -20089,7 +20115,7 @@
       "pr": "—",
       "gr": "Em análise",
       "st": "Novo",
-      "vl": 1572.6
+      "vl": 1572.06
     },
     {
       "n": "99911694",
@@ -24265,7 +24291,7 @@
       "vl": 0.0
     }
   ],
-  "ticketsRawUpdatedAt": "2026-12-29T15:08:18.826058-03:00",
+  "ticketsRawUpdatedAt": "2026-12-29T16:08:04.288711-03:00",
   "ordersByCarrier": {
     "2026-06": {
       "M": 1899,
