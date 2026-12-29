@@ -7525,10 +7525,10 @@
       },
       "casasbahia": {
         "metrics": {},
-        "ts": "2026-12-29T08:07:55.907060-03:00",
+        "ts": "2026-12-29T12:38:03.060643-03:00",
         "tickets": 0,
         "sacForaPrazo": 0,
-        "casosCriticos": 1,
+        "casosCriticos": 0,
         "solicitacaoDevolucaoAmarelo": 0,
         "solicitacaoDevolucaoVermelho": 0,
         "solicitacaoDevolucao": 0
@@ -37022,7 +37022,7 @@
       "frete": 0.0,
       "total": 389.97,
       "valor_real_fechado": 0.0,
-      "aceito": false
+      "aceito": true
     },
     {
       "pedido": "701-5370794-4941835",
@@ -38844,7 +38844,7 @@
       "aceito": false
     }
   ],
-  "descontosUpdatedAt": "2026-12-29T12:07:59.349108-03:00",
+  "descontosUpdatedAt": "2026-12-29T12:38:03.060643-03:00",
   "descontosAggByMonth": {
     "2026-02": {
       "magalu": {
@@ -39366,7 +39366,7 @@
     "2026-11": {
       "amazon": {
         "count": 98,
-        "countAceito": 38,
+        "countAceito": 39,
         "descontoTotal": 18327.76,
         "custoTotal": 115377.57,
         "valorPedidoTotal": 147215.29,
